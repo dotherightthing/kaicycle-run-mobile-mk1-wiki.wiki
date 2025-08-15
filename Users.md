@@ -1,4 +1,4 @@
-# Kaicycle App Help: Users
+# Users
 
 ## Introduction
 
