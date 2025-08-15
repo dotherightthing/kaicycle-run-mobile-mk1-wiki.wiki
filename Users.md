@@ -32,12 +32,12 @@ Share the Apps Script project which is linked to the spreadsheet as a code libra
 
 Note:
 
-* **Viewer** access only provides access to the *STABLE** (deployed) version of the app: **Kaicycle App Help > Mobile App > Open Stable App**
+* **Viewer** access only provides access to the **STABLE** (deployed) version of the app: **Kaicycle App Help > Mobile App > Open Stable App**
 * **Editor** also provides access to the **Deploy** menu and in turn the **DEV** (`Head`) version of the app: **Kaicycle App Help > Mobile App > Open Dev App**
 
 ## Mobile App Users only
 
-The app has a status of **testing** rather than **in production**. This means that only **Test** users may access the app.
+The app has a permanent status of **testing** rather than **in production**. This means that only **Test** users may access the app.
 
 To add a test user to the GCP (Google Cloud Platform) project:
 
