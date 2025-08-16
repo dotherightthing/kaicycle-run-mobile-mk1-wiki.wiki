@@ -1,6 +1,10 @@
-# Cache
+# Customise app
 
 ## Introduction
+
+TODO
+
+## Cache
 
 The **Cache** is a temporary place to store information, which:
 
@@ -9,13 +13,13 @@ The **Cache** is a temporary place to store information, which:
 
 The [Apps Script PropertiesService](https://developers.google.com/apps-script/reference/properties) is used to store this information.
 
-## Viewing the Cache
+### Viewing the Cache
 
 **Kaicycle App Help > Cache > View Cache** displays the contents of the cache in a modal (pop-up window).
 
 The data is formatted as JSON (JavaScript Object Notation), which groups properties (labels) with their current values.
 
-## Emptying the Cache
+### Emptying the Cache
 
 **Kaicycle App Help > Cache > Clear Cache** deletes all data from the cache.
 
