@@ -26,10 +26,10 @@ The following steps will add a **Spreadsheet Admin** with a role of **Editor**. 
 
 Note: only existing **Spreadsheet Admins** can add new ones. If you wish to become a **Spreadsheet Admin** please ask an existing **Spreadsheet Admin** to add you. The developer can do this but for security reasons it's recommended that you ask someone at Kaicycle.
 
-1. Click the spreadsheet **Share** button (top right)
+1. Click the **Share** button (top right of Spreadsheet)
 2. Click the **Add people, groups and calendar events** search field
 3. Type or paste one or more email addresses
-4. Select **Editor** from **Viewer/Commenter/Editor** dropdown
+4. Open the **Viewer/Commenter/Editor** dropdown and select **Editor**
 5. Click the **Done** button
 
 ## Menu items
@@ -41,16 +41,16 @@ The following steps will provide access to the Apps Script project, which is lin
 Note: only existing **Spreadsheet App Users** can add new ones. If you wish to become a **Spreadsheet App User** please ask an existing **Spreadsheet App User** to add you. Alternatively, [ask the developer to add you](mailto:dotherightthingnz@gmail.com?subject=[Github]%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20a%20spreadsheet%20app%20user).
 
 1. **Kaicycle App Help > Manage Users > Add a Spreadsheet App User**
-2. Click the **Share this project with others** button (top right).
+2. Click the **Share this project with others** button (top right of Apps Script overview screen).
 3. Click the **Add people, groups and calendar events** search field
 4. Type or paste one or more email addresses
-5. Select **Editor** from **Viewer/Editor** dropdown
+5. Open the **Viewer/Editor** dropdown and select **Editor**
 6. Click the **Done** button
 
 Note:
 
-* **Viewer** access only provides access to the **STABLE** (deployed) version of the app: **Kaicycle App Help > Mobile App > Open Stable App**
-* **Editor** also provides access to the **Deploy** menu and in turn the **DEV** (`Head`) version of the app: **Kaicycle App Help > Mobile App > Open Dev App**
+* **Viewer** access only provides access to the STABLE (deployed) version of the app: **Kaicycle App Help > Mobile App > Open Stable App**
+* **Editor** also provides access to the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App Help > Mobile App > Open Dev App**
 
 ### Add a Mobile App User
 
