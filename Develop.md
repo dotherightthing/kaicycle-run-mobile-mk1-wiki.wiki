@@ -16,6 +16,15 @@ Please [email the developer to request access](mailto:dotherightthingnz@gmail.co
 
 Opens the Apps Script project for the spreadsheet. This is where the app is connected to the spreadsheet.
 
+After publishing a new version of the app, update the version the spreadsheet is using:
+
+1. Open menu item
+2. Open **Editor** (left hand nav bar)
+3. Locate **Libraries**
+4. Double-click `KaicycleRunMobileMk1`
+5. Select the latest numbered from the **Version** dropdown
+6. Click the **Save** button
+
 ### Develop > Github repository - App
 
 Opens the Github repository, the source of truth. This is a private repository which contains the app code and technical documentation.
