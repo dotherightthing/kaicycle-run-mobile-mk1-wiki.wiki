@@ -10,10 +10,6 @@ Some parts of the app can be customised without involving a developer.
 
 TODO
 
-### Customise > Regenerate spreadsheet inputs (checkboxes and dropdowns)
-
-TODO
-
 ### Customise > Clear cache
 
 This deletes all data from the cache.
@@ -26,3 +22,7 @@ The [Apps Script PropertiesService](https://developers.google.com/apps-script/re
 Clear the cache after changing the spreadsheet or if the app and spreadsheet don't match up anymore due to the cached data being stale (out of date).
 
 After clearing the cache, you will need to quit and reopen the app (or refresh the spreadsheet) so that the app can reinitialise with fresh data.
+
+### Customise > Regenerate spreadsheet inputs (checkboxes and dropdowns)
+
+TODO
