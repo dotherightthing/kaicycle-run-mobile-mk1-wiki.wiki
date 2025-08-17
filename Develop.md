@@ -22,7 +22,7 @@ After publishing a new version of the app, update the version the spreadsheet is
 2. Open **Editor** (left hand nav bar)
 3. Locate **Libraries**
 4. Double-click `KaicycleRunMobileMk1`
-5. Select the latest numbered from the **Version** dropdown
+5. Select the latest numbered version from the **Version** dropdown
 6. Click the **Save** button
 
 ### Develop > Github repository - App
