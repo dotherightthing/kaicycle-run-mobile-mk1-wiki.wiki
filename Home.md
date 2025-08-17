@@ -11,6 +11,10 @@ This wiki is a work in progress. Content is currently scattered over multiple lo
 * The Quick Start guide (Google Doc)
 * Developer assistance provided by email.
 
+## "Kaicycle App" menu items
+
+This refers to the extra "Kaicycle App" menu which the app adds to the spreadsheet.
+
 ## Pages
 
 Please select a page from the sidebar.
