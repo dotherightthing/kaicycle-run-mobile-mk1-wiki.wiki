@@ -1,10 +1,41 @@
 # Spreadsheet app
 
+## Introduction
+
+Spreadsheet app users can see and use enhancements to the spreadsheet. These include generated dropdown menus and checkboxes, and the Kaicycle App menu.
+
+## "Kaicycle App" menu items
+
+### Spreadsheet app > Add Editor to Spreadsheet
+
+Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
+
+Please add the user as an **Editor**.
+
+The app reads and writes spreadsheet data, so **both mobile app users and spreadsheet users need permission to edit the spreadsheet**.
+
+### Spreadsheet app > Add user to Apps Script project
+
+The following steps will provide access to the "Kaicycle Run Mobile Mk1" **Apps Script** project, which is linked to the spreadsheet as a code library.
+
+Note: only existing **Spreadsheet App Users** can add new ones. If you wish to become a **Spreadsheet App User** please ask an existing **Spreadsheet App User** to add you. Alternatively, [ask the developer to add you](mailto:dotherightthingnz@gmail.com?subject=[Github]%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20a%20spreadsheet%20app%20user).
+
+1. **Kaicycle App > Share > Add a Spreadsheet App User**
+2. This will open the Apps Script project overview screen
+3. Click the **Share this project with others** button (top right)
+4. Click the **Add people, groups and calendar events** search field
+5. Type or paste one or more email addresses
+6. Open the **Viewer/Editor** dropdown and select **Editor**
+7. Click the **Done** button
+
+Note:
+
+* **Viewer** access only provides access to the STABLE (deployed) version of the app: **Kaicycle App > Mobile App > Open Stable App**
+* **Editor** also provides access to the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > Open Dev App**
+
 ## Features
 
-### Kaicycle App Help menu
-
-#### Links
+### "Kaicycle App" menu
 
 Menu item links will only work for Spreadsheet App Users.
 
