@@ -6,21 +6,33 @@ Information for developers.
 
 ## "Kaicycle App" menu items
 
-### Develop > Apps Script project
+### Develop > Apps Script project - App
 
-Opens the Apps Script project. This is where the app code is hosted.
+Opens the Apps Script project for the app. This is where the app code is hosted.
 
 Please [email the developer to request access](mailto:dotherightthingnz@gmail.com?subject=%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20developer).
 
-### Develop > Github repository
+### Develop > Apps Script project - Master spreadsheet
+
+Opens the Apps Script project for the spreadsheet. This is where the app is connected to the spreadsheet.
+
+### Develop > Github repository - App
 
 Opens the Github repository, the source of truth. This is a private repository which contains the app code and technical documentation.
 
 Please [email the developer to request access](mailto:dotherightthingnz@gmail.com?subject=%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20developer).
 
-### Develop > Version history
+### Develop > Github repository - Wiki
 
-Opens a popup containing the Apps Script project version history.
+Opens the public wiki for the app. The wiki is automatically updated whenever code is pushed to the app repository.
+
+### Develop > Spreadsheet - Master
+
+This is Kaicycle's copy of the spreadsheet.
+
+### Develop > Spreadsheet - Test
+
+This is an editable copy of the spreadsheet used for testing.
 
 ### Develop > View cache
 

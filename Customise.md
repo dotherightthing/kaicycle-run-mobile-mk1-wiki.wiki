@@ -10,7 +10,7 @@ Some parts of the app can be customised without involving a developer.
 
 TODO
 
-### Customise > Regenerate spreadsheet inputs
+### Customise > Regenerate spreadsheet inputs (checkboxes and dropdowns)
 
 TODO
 
