@@ -6,8 +6,6 @@ Some parts of the app can be customised without involving a developer.
 
 ## "Kaicycle App" menu items
 
-Note: menu item links will only work for Spreadsheet App Users.
-
 ### Customise > Edit variables
 
 TODO
