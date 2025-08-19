@@ -12,7 +12,7 @@ This opens the "Run Variables" sheet which contains editable values used by the 
 
 #### Branding
 
-|Variable                 |For                                                                                                                  |Edit                        |
+|Variable                 |Desc                                                                                                                 |Edit                        |
 |-------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------|
 |NRBrandColors            |Base colours used in the Mobile App (as `--js` CSS variables)                                                        |Fill color                  |
 
@@ -24,7 +24,7 @@ The app uses Data Validation rules to control which values can be input into the
 
 Dropdowns are constructed from multiple values:
 
-|Variable                 |For                                                                                                                  |Edit                        |
+|Variable                 |Desc                                                                                                                 |Edit                        |
 |-------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------|
 |NRContainerTypes         |Containers that food waste comes in                                                                                  |Text                        |
 |NRContainerCapacities    |Volume in litres of (adjacent) NRContainerTypes                                                                      |Text                        |
@@ -41,13 +41,13 @@ Note: Please do not edit the dropdowns directly. The Mobile App will not functio
 
 #### Columns
 
-|Variable                 |For                                                                                                                  |Edit                        |
+|Variable                 |Desc                                                                                                                 |Edit                        |
 |-------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------|
 |NRColumnHeaders          |Used by the Mobile App to retrieve columns data; used by both the Mobile and Spreadsheet Apps to isolate date columns|Text (must match run sheets)|
 
 #### Testing
 
-|Variable                 |For                                                                                                                  |Edit                        |
+|Variable                 |Desc                                                                                                                 |Edit                        |
 |-------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------|
 |NRTestSpreadsheetId      |Links DEV Mobile App to Kaicycle Run Mobile Mk1 Testsheet                                                            |Text (TODO source)          |
 |NRTestSpreadsheetScriptId|Links DEV Mobile app to Kaicycle Run Mobile Mk1 Testsheet                                                            |Text (TODO source)          |
@@ -56,7 +56,7 @@ Note: Please do not edit the dropdowns directly. The Mobile App will not functio
 
 The following variables are hardcoded in the app (main.js) and require a developer to change them:
 
-|Variable                 |For                                                                                                                  |Edit                        |
+|Variable                 |Desc                                                                                                                 |Edit                        |
 |-------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------|
 |companyName              |TODO                                                                                                                 |-                           |
 |cloudProjectId           |TODO                                                                                                                 |-                           |
