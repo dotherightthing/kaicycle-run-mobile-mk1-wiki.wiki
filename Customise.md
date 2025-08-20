@@ -45,13 +45,6 @@ Note: Please do not edit the dropdowns directly. The Mobile App will not functio
 |-------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------|
 |NRColumnHeaders          |Used by the Mobile App to retrieve columns data; used by both the Mobile and Spreadsheet Apps to isolate date columns|Text (must match run sheets)|
 
-#### Testing
-
-|Variable                 |Purpose                                                                                                              |Edit                        |
-|-------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------|
-|NRTestSpreadsheetId      |Links DEV Mobile App to Kaicycle Run Mobile Mk1 Testsheet                                                            |Text (TODO source)          |
-|NRTestSpreadsheetScriptId|Links DEV Mobile app to Kaicycle Run Mobile Mk1 Testsheet                                                            |Text (TODO source)          |
-
 #### Other
 
 The following variables are hardcoded in the app (main.js) and require a developer to change them:
