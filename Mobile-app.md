@@ -38,8 +38,8 @@ The steps below assume that you are already a Project Principal:
 4. Click the **Add users** button
 5. Enter an email address into the input field
 6. Click the **Save** button
-7. This user is now allowed to access the **STABLE** version of the app: **Kaicycle App > Mobile App > Open Stable App**
-8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > Open Dev App**
+7. This user is now allowed to access the **STABLE** version of the app: **Kaicycle App > Mobile App > Open STABLE app**
+8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > Open DEV app**
 
 ### Mobile app > Add Project Principal to Google Cloud project
 

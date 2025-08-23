@@ -47,29 +47,7 @@ Note: Please do not edit the dropdowns directly. The Mobile App will not functio
 
 #### Other
 
-The following variables are hardcoded in the app (main.js) and require a developer to change them:
-
-|Variable                 |Purpose                                                                                                              |Edit                        |
-|-------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------|
-|companyName              |TODO                                                                                                                 |-                           |
-|cloudProjectId           |TODO                                                                                                                 |-                           |
-|dateFormat               |TODO                                                                                                                 |-                           |
-|debug                    |TODO                                                                                                                 |-                           |
-|definitions              |TODO                                                                                                                 |-                           |
-|deploymentIds            |TODO                                                                                                                 |-                           |
-|developerEmail           |TODO                                                                                                                 |-                           |
-|favicon                  |TODO                                                                                                                 |-                           |
-|feedbackEmail            |TODO                                                                                                                 |-                           |
-|links                    |TODO                                                                                                                 |-                           |
-|logo                     |TODO                                                                                                                 |-                           |
-|mapLocale                |TODO                                                                                                                 |-                           |
-|rangeValidations         |TODO                                                                                                                 |-                           |
-|runExtrasLabel           |TODO                                                                                                                 |-                           |
-|runGroups                |TODO                                                                                                                 |-                           |
-|scriptIds                |TODO                                                                                                                 |-                           |
-|spreadsheetIds           |TODO                                                                                                                 |-                           |
-|templates                |TODO                                                                                                                 |-                           |
-|title                    |TODO                                                                                                                 |-                           |
+TODO - embed
 
 ### Customise > Clear cache
 
