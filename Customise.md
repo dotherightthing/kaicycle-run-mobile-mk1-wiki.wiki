@@ -58,7 +58,6 @@ The following variables are hardcoded in the app (main.js) and require a develop
 |definitions              |TODO                                                                                                                 |-                           |
 |deploymentIds            |TODO                                                                                                                 |-                           |
 |developerEmail           |TODO                                                                                                                 |-                           |
-|experimental             |TODO                                                                                                                 |-                           |
 |favicon                  |TODO                                                                                                                 |-                           |
 |feedbackEmail            |TODO                                                                                                                 |-                           |
 |links                    |TODO                                                                                                                 |-                           |
