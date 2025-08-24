@@ -10,7 +10,7 @@ The mobile app is a smartphone-friendly interface which reads from and writes to
 
 Opens the latest version of the STABLE (published) app. This includes all changes in the version history (accessible from the footer of the mobile app).
 
-### Mobile app > Master Spreadsheet - Add Editor (Help)
+### Mobile app > Master Spreadsheet - Add Editor
 
 Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
 
@@ -43,7 +43,7 @@ The steps below assume that you are already a Project Principal:
 
 Opens the latest version of the DEV (development) app. This includes undocumented and experimental changes.
 
-### Mobile app > Test Spreadsheet - Add Editor (Help)
+### Mobile app > Test Spreadsheet - Add Editor
 
 See above
 

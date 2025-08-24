@@ -6,7 +6,7 @@ Spreadsheet app users can see and use enhancements to the spreadsheet. These inc
 
 ## "Kaicycle App" menu items
 
-### Spreadsheet app > Master Spreadsheet - Add Editor (Help)
+### Spreadsheet app > Master Spreadsheet - Add Editor
 
 Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
 
