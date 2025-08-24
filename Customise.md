@@ -32,9 +32,9 @@ Dropdowns are constructed from multiple values:
 |NRNonVolumes             |Alternatives if the food waste collector couldn't access the container to determine how full it was                  |Text, Fill color, New rows  |
 |NRDateFlags              |Additional information for food waste collectors                                                                     |Text, Fill color, New rows  |
 
-After changing any of these values, run **Customise > Regenerate spreadsheet inputs (checkboxes and dropdowns)** (see below).
+After changing any of these values, run **Customise > Spreadsheet - Regenerate inputs (checkboxes and dropdowns)** (see below).
 
-Note: Please do not edit the dropdowns directly. The Mobile App will not function properly and you will lose your changes the next time **Regenerate spreadsheet inputs** is run.
+Note: Please do not edit the dropdowns directly. The Mobile App will not function properly and you will lose your changes the next time **Spreadsheet - Regenerate inputs** is run.
 
 <!-- TODO: Rename Run Variables to Customise Kaicycle App or Kaicycle App -->
 <!-- TODO: In Kaicycle App Variables, Replace SS with SA (Spreadsheet App) and App with MA (Mobile App), or remove explanations as they are now in this wiki -->
@@ -62,7 +62,7 @@ Clear the cache after changing the spreadsheet or if the app and spreadsheet don
 
 After clearing the cache, you will need to quit and reopen the app (or refresh the spreadsheet) so that the app can reinitialise with fresh data.
 
-### Customise > Regenerate spreadsheet inputs (checkboxes and dropdowns)
+### Customise > Spreadsheet - Regenerate inputs (checkboxes and dropdowns)
 
 This process takes several minutes. Checkboxes and Dropdowns will disappear and be replaced by their data values. After a delay, the checkboxes and dropdowns will reappear.
 
