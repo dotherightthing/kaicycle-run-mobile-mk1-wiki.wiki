@@ -45,7 +45,7 @@ This is Kaicycle's copy of the Spreadsheet.
 
 Opens the Apps Script project for the Master Spreadsheet.
 
-The Master Spreadsheet connects to the App's Apps Scripts project by importing `Kaicycle Run Mobile` (`KaicycleRunMobileMk1`) as a Google Apps Script Library.
+The Master Spreadsheet connects to the App's Apps Scripts project by importing `KaicycleRunMobileMk1` as a Google Apps Script Library.
 
 After publishing a new version of the app, update the version the Master Spreadsheet is using:
 
@@ -68,7 +68,7 @@ This is an editable copy of the spreadsheet used for testing.
 
 Opens the Apps Script project for the Test Spreadsheet.
 
-The Test Spreadsheet connects to the App's Apps Scripts project by importing `Kaicycle Run Mobile` (`KaicycleRunMobileMk1`) as a Google Apps Script Library.
+The Test Spreadsheet connects to the App's Apps Scripts project by importing `KaicycleRunMobileMk1` as a Google Apps Script Library.
 
 The Test Spreadsheet always uses the `head` (latest) version of `KaicycleRunMobileMk1`.
 
@@ -82,7 +82,7 @@ Please [email the developer to request access](mailto:dotherightthingnz@gmail.co
 
 Opens the Apps Script project for the Unit Tests. 
 
-The Unit Tests connect to the main app by importing `Kaicycle Run Mobile` (`KaicycleRunMobileMk1`) and `QUnitGS2` as Google Apps Script Libraries.
+The Unit Tests connect to the main app by importing `KaicycleRunMobileMk1` and `QUnitGS2` as Google Apps Script Libraries.
 
 The Test Spreadsheet always uses the `head` (latest) version of `KaicycleRunMobileMk1`.
 
