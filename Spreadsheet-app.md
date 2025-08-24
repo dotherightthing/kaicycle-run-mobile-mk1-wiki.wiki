@@ -6,7 +6,7 @@ Spreadsheet app users can see and use enhancements to the spreadsheet. These inc
 
 ## "Kaicycle App" menu items
 
-### Spreadsheet app > Add Editor to Spreadsheet
+### Spreadsheet app > Master Spreadsheet - Add Editor (Help)
 
 Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
 
@@ -14,7 +14,7 @@ Please add the user as an **Editor**.
 
 The app reads and writes spreadsheet data, so **both mobile app users and spreadsheet users need permission to edit the spreadsheet**.
 
-### Spreadsheet app > Add user to Apps Script project
+### Spreadsheet app > App - Apps Script project - Add Editor
 
 The following steps will provide access to the "Kaicycle Run Mobile Mk1" **Apps Script** project, which is linked to the spreadsheet as a code library.
 
@@ -30,8 +30,8 @@ Note: only existing **Spreadsheet App Users** can add new ones. If you wish to b
 
 Note:
 
-* **Viewer** access only provides access to the STABLE (deployed) version of the app: **Kaicycle App > Mobile App > Open STABLE app**
-* **Editor** also provides access to the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > Open DEV app**
+* **Viewer** access only provides access to the STABLE (deployed) version of the app: **Kaicycle App > Mobile App > App - Open STABLE Mobile app**
+* **Editor** also provides access to the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > App - Open DEV Mobile app**
 
 ## Features
 

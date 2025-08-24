@@ -6,11 +6,11 @@ The mobile app is a smartphone-friendly interface which reads from and writes to
 
 ## "Kaicycle App" menu items
 
-### Mobile app > Open STABLE app
+### Mobile app > App - Open STABLE Mobile app
 
 Opens the latest version of the STABLE (published) app. This includes all changes in the version history (accessible from the footer of the mobile app).
 
-### Mobile app > Add Editor to Spreadsheet
+### Mobile app > Master Spreadsheet - Add Editor (Help)
 
 Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
 
@@ -18,7 +18,7 @@ Please add the user as an **Editor**.
 
 The app reads and writes spreadsheet data, so **both mobile app users and spreadsheet users need permission to edit the spreadsheet**.
 
-### Mobile app > Add Test User to Google Cloud project
+### Mobile app > Google Cloud project - Add Test User
 
 This opens the "kaicycle-run-mobile-mk1" **Google Cloud** project, where **Test Users** are managed.
 
@@ -34,24 +34,24 @@ The steps below assume that you are already a Project Principal:
 4. Click the **Add users** button
 5. Enter an email address into the input field
 6. Click the **Save** button
-7. This user is now allowed to access the **STABLE** version of the app: **Kaicycle App > Mobile App > Open STABLE app**
-8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > Open DEV app**
+7. This user is now allowed to access the **STABLE** version of the app: **Kaicycle App > Mobile App > App - Open STABLE Mobile app**
+8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > App - Open DEV Mobile app**
 
 ---
 
-### Mobile app > Open DEV app
+### Mobile app > App - Open DEV Mobile app
 
 Opens the latest version of the DEV (development) app. This includes undocumented and experimental changes.
 
-### Mobile app > Add Editor to Spreadsheet
+### Mobile app > Test Spreadsheet - Add Editor (Help)
 
 See above
 
-### Mobile app > Add Test User to Google Cloud project
+### Mobile app > Google Cloud project - Add Test User
 
 See above
 
-### Mobile app > Add Editor to Apps Script project
+### Mobile app > App - Apps Script project - Add Editor
 
 This is only necessary if a Mobile App user needs to access the **DEV** app.
 
@@ -69,12 +69,12 @@ Note: only existing **Spreadsheet App Users** can add new ones. If you wish to b
 
 Note:
 
-* **Viewer** access only provides access to the STABLE (deployed) version of the app: **Kaicycle App > Mobile App > Open STABLE app**
-* **Editor** also provides access to the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > Open DEV app**
+* **Viewer** access only provides access to the STABLE (deployed) version of the app: **Kaicycle App > Mobile App > App - Open STABLE Mobile app**
+* **Editor** also provides access to the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > App - Open DEV Mobile app**
 
 ---
 
-### Mobile app > Add Project Principal to Google Cloud project
+### Mobile app > Google Cloud project - Add Project Principal
 
 This opens the "kaicycle-run-mobile-mk1" **Google Cloud** project, where **Project Principals** (Admins) are managed. Only **Project Principals** are able to add **Test Users** (see above).
 

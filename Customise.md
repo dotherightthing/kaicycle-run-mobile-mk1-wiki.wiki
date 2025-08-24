@@ -6,7 +6,7 @@ Some parts of the app can be customised without involving a developer.
 
 ## "Kaicycle App" menu items
 
-### Customise > Edit variables
+### Customise > App - Edit variables
 
 This opens the "Run Variables" sheet which contains editable values used by the app.
 
@@ -49,7 +49,7 @@ Note: Please do not edit the dropdowns directly. The Mobile App will not functio
 
 TODO - embed
 
-### Customise > Clear cache
+### Customise > App - Clear cache
 
 This deletes all data from the cache.
 
@@ -80,7 +80,7 @@ A side effect of changing the dropdown values is that many cells that have alrea
 
 #### Test your changes
 
-1. **Kaicycle Help > Mobile app > Open STABLE app**
+1. **Kaicycle Help > Mobile app > App - Open STABLE Mobile app**
 2. Load the relevant run
 3. Locate the relevant collection
 4. Select a value from the dropdown or toggle a checkbox

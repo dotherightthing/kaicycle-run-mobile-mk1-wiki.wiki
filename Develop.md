@@ -67,11 +67,11 @@ Opens the public wiki for the app. The wiki is automatically updated whenever co
 
 ---
 
-### Develop > View cache
+### Develop > App - View cache
 
 This displays the contents of the cache in a modal (pop-up window).
 
-### Develop > Clear cache
+### Develop > App - Clear cache
 
 This deletes all data from the cache.
 
