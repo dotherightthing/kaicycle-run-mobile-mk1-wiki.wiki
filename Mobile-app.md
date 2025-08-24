@@ -14,9 +14,7 @@ Opens the latest version of the STABLE (published) app. This includes all change
 
 Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
 
-Please add the user as an **Editor**.
-
-The app reads and writes spreadsheet data, so **both mobile app users and spreadsheet users need permission to edit the spreadsheet**.
+The STABLE (published) app reads from and writes to the Master Spreadsheet, so please add the user as an **Editor**.
 
 ### Mobile app > Google Cloud project - Add Test User
 
@@ -45,7 +43,9 @@ Opens the latest version of the DEV (development) app. This includes undocumente
 
 ### Mobile app > Test Spreadsheet - Add Editor
 
-See above
+Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
+
+The DEV (development) app reads from and writes to the Test Spreadsheet, so please add the user as an **Editor**.
 
 ### Mobile app > Google Cloud project - Add Test User
 
