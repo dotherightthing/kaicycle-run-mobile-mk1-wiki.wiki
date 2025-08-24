@@ -43,7 +43,9 @@ This is Kaicycle's copy of the Spreadsheet.
 
 ### Develop > Master Spreadsheet - Apps Script project
 
-Opens the Apps Script project for the Master Spreadsheet. This is where the Master Spreadsheet connects to the app.
+Opens the Apps Script project for the Master Spreadsheet.
+
+The Master Spreadsheet connects to the App's Apps Scripts project by importing `Kaicycle Run Mobile` (`KaicycleRunMobileMk1`) as a Google Apps Script Library.
 
 After publishing a new version of the app, update the version the Master Spreadsheet is using:
 
@@ -54,6 +56,8 @@ After publishing a new version of the app, update the version the Master Spreads
 5. Select the latest numbered version from the **Version** dropdown
 6. Click the **Save** button
 
+`Code.js` calls methods in the main app via the `triggerKrm~` functions in the main app's `Middleware.js`.
+
 ---
 
 ### Develop > Test Spreadsheet
@@ -62,15 +66,29 @@ This is an editable copy of the spreadsheet used for testing.
 
 ### Develop > Test Spreadsheet - Apps Script project
 
-Opens the Apps Script project for the Test Spreadsheet. This is where the Test Spreadsheet connects to the app.
+Opens the Apps Script project for the Test Spreadsheet.
 
-The Test Spreadsheet always uses the `head` version of `KaicycleRunMobileMk1`.
+The Test Spreadsheet connects to the App's Apps Scripts project by importing `Kaicycle Run Mobile` (`KaicycleRunMobileMk1`) as a Google Apps Script Library.
+
+The Test Spreadsheet always uses the `head` (latest) version of `KaicycleRunMobileMk1`.
+
+`Code.js` calls methods in the main app via the `triggerKrm~` functions in the main app's `Middleware.js`.
+
+Please [email the developer to request access](mailto:dotherightthingnz@gmail.com?subject=%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20developer).
 
 ---
 
 ### Develop > Unit Tests - Apps Script project
 
-TODO
+Opens the Apps Script project for the Unit Tests. 
+
+The Unit Tests connect to the main app by importing `Kaicycle Run Mobile` (`KaicycleRunMobileMk1`) and `QUnitGS2` as Google Apps Script Libraries.
+
+The Test Spreadsheet always uses the `head` (latest) version of `KaicycleRunMobileMk1`.
+
+`Code.js` calls methods in the main app via the `testKrm~` functions in the main app's `Middleware.js`.
+
+Please [email the developer to request access](mailto:dotherightthingnz@gmail.com?subject=%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20developer).
 
 ### Develop > Unit Tests - Github repository
 
