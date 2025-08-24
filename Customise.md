@@ -12,9 +12,9 @@ This opens the "Run Variables" sheet which contains editable values used by the 
 
 #### Branding
 
-|Variable                 |Purpose                                                                                                              |Edit                        |
-|-------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------|
-|NRBrandColors            |Base colours used in the Mobile App (as `--js` CSS variables)                                                        |Fill color                  |
+| Variable      | Purpose                                                       | Edit       |
+| ------------- | ------------------------------------------------------------- | ---------- |
+| NRBrandColors | Base colours used in the Mobile App (as `--js` CSS variables) | Fill color |
 
 #### Checkboxes and Dropdowns
 
@@ -24,30 +24,35 @@ The app uses Data Validation rules to control which values can be input into the
 
 Dropdowns are constructed from multiple values:
 
-|Variable                 |Purpose                                                                                                              |Edit                        |
-|-------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------|
-|NRContainerTypes         |Containers that food waste comes in                                                                                  |Text                        |
-|NRContainerCapacities    |Volume in litres of (adjacent) NRContainerTypes                                                                      |Text                        |
-|NRVolumeFractions        |Fractions of how full a container may be - `1/4` (25%), `1/2` (50%), `3/4` (75%), `4/4` (100%), `5/4` (overfull)     |Text, New rows              |
-|NRNonVolumes             |Alternatives if the food waste collector couldn't access the container to determine how full it was                  |Text, Fill color, New rows  |
-|NRDateFlags              |Additional information for food waste collectors                                                                     |Text, Fill color, New rows  |
+| Variable              | Purpose                                                                                                          | Edit                       |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| NRContainerTypes      | Containers that food waste comes in                                                                              | Text                       |
+| NRContainerCapacities | Volume in litres of (adjacent) NRContainerTypes                                                                  | Text                       |
+| NRVolumeFractions     | Fractions of how full a container may be - `1/4` (25%), `1/2` (50%), `3/4` (75%), `4/4` (100%), `5/4` (overfull) | Text, New rows             |
+| NRNonVolumes          | Alternatives if the food waste collector couldn't access the container to determine how full it was              | Text, Fill color, New rows |
+| NRDateFlags           | Additional information for food waste collectors                                                                 | Text, Fill color, New rows |
 
 After changing any of these values, run **Customise > Spreadsheet - Regenerate inputs (checkboxes and dropdowns)** (see below).
 
 Note: Please do not edit the dropdowns directly. The Mobile App will not function properly and you will lose your changes the next time **Spreadsheet - Regenerate inputs** is run.
 
 <!-- TODO: Rename Run Variables to Customise Kaicycle App or Kaicycle App -->
+
 <!-- TODO: In Kaicycle App Variables, Replace SS with SA (Spreadsheet App) and App with MA (Mobile App), or remove explanations as they are now in this wiki -->
 
 #### Columns
 
-|Variable                 |Purpose                                                                                                              |Edit                        |
-|-------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------|
-|NRColumnHeaders          |Used by the Mobile App to retrieve columns data; used by both the Mobile and Spreadsheet Apps to isolate date columns|Text (must match run sheets)|
+| Variable        | Purpose                                                                                                               | Edit                         |
+| --------------- | --------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| NRColumnHeaders | Used by the Mobile App to retrieve columns data; used by both the Mobile and Spreadsheet Apps to isolate date columns | Text (must match run sheets) |
 
-#### Other
+#### Other - appConfig
 
-TODO - embed
+`appConfig` is located in `Main.js` and as such is only accessible to developers.
+
+The table below is extracted from the developer documentation in `MAN.md`.
+
+<!--- @@inject: ../Extracted/appconfig_clean.md --->
 
 ### Customise > App - Clear cache
 
@@ -55,8 +60,8 @@ This deletes all data from the cache.
 
 The [Apps Script PropertiesService](https://developers.google.com/apps-script/reference/properties) is used to **cache** information which:
 
-* is expensive (time-consuming) for the app to query the spreadsheet for
-* needs to be accessible from different parts of the application.
+- is expensive (time-consuming) for the app to query the spreadsheet for
+- needs to be accessible from different parts of the application.
 
 Clear the cache after changing the spreadsheet or if the app and spreadsheet don't match up anymore due to the cached data being stale (out of date).
 
@@ -81,8 +86,8 @@ A side effect of changing the dropdown values is that many cells that have alrea
 #### Test your changes
 
 1. **Kaicycle Help > Mobile app > App - Open STABLE Mobile app**
-2. Load the relevant run
-3. Locate the relevant collection
-4. Select a value from the dropdown or toggle a checkbox
-5. **Kaicycle Help > Develop > Master Spreadsheet**
-6. Review the cell used by this collection and date and verify that the selected value is shown there.
+1. Load the relevant run
+1. Locate the relevant collection
+1. Select a value from the dropdown or toggle a checkbox
+1. **Kaicycle Help > Develop > Master Spreadsheet**
+1. Review the cell used by this collection and date and verify that the selected value is shown there.
