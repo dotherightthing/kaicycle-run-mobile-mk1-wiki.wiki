@@ -50,9 +50,31 @@ Note: Please do not edit the dropdowns directly. The Mobile App will not functio
 
 `appConfig` is located in `Main.js` and as such is only accessible to developers.
 
-The table below is extracted from the developer documentation in `MAN.md`.
+The table below lists the properties of `appConfig`. This is an extract from the full developer documentation in `MAN.md`.
 
 <!--- @@inject: ../Extracted/appconfig_clean.md --->
+
+| Name           | Type                 | Description                                                                                                                                                                                          |
+| -------------- | -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| appName        | <code>string</code>  | Name of the app (used by KrmPage).                                                                                                                                                                   |
+| cloudProjectId | <code>string</code>  | Cloud Project ID (used by Spreadsheet App menu).                                                                                                                                                     |
+| companyName    | <code>string</code>  | Company name (used by KrmPage).                                                                                                                                                                      |
+| dateFormat     | <code>string</code>  | Display format of collection dates in the spreadsheet (used by KrmPage, KrmRun).                                                                                                                     |
+| debug          | <code>boolean</code> | Toggle debugging messages (used by KrmCache, KrmPage, KrmSheet).                                                                                                                                     |
+| definitions    | <code>object</code>  | Expansions for abbreviations used in the spreadsheet (used by KrmCollection, KrmPage).                                                                                                               |
+| deploymentIds  | <code>object</code>  | Deployment IDs of this standalone project (head: DEV Mobile App, pub: STABLE Mobile App, test: Unit Tests app) (used by Spreadsheet App menu, KrmApp.env).                                           |
+| developerEmail | <code>string</code>  | Email address of the person who manages this app (used by KrmPage).                                                                                                                                  |
+| favicon        | <code>string</code>  | URL of image to show when bookmarking the page (used by KrmPage).                                                                                                                                    |
+| links          | <code>object</code>  | URLs (used by Spreadsheet App menu and KrmPage).                                                                                                                                                     |
+| logo           | <code>string</code>  | Url of image to display at the top of the page (used by KrmPage).                                                                                                                                    |
+| mapLocale      | <code>string</code>  | City and country information passed to Google Maps along with the address (used by KrmRun, KrmUiCollection).                                                                                         |
+| runExtrasLabel | <code>string</code>  | Label for the checkbox which appears below the run dropdowns in the Mobile App (used by KrmPage).                                                                                                    |
+| runGroups      | <code>Array</code>   | Run objects, one per spreadsheet sheet; includes sheet name, run names, run extras names, number of rows between runs, text in last run row (used by Spreadsheet App menu, KrmPage, KrmSpreadsheet). |
+| scriptIds      | <code>object</code>  | IDs of the various Apps Scripts projects (used by Spreadsheet App menu, KrmApp.env)                                                                                                                  |
+| spreadsheetIds | <code>object</code>  | ID of each spreadsheet as taken from its URL (used by Spreadsheet App menu, KrmApp.env)                                                                                                              |
+| title          | <code>string</code>  | Title of the app (used by KrmPage).                                                                                                                                                                  |
+
+<!--- @@inject-end: ../Extracted/appconfig_clean.md --->
 
 ### Customise > App - Clear cache
 
