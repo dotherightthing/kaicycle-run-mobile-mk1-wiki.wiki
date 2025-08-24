@@ -10,10 +10,6 @@ The mobile app is a smartphone-friendly interface which reads from and writes to
 
 Opens the latest version of the STABLE (published) app. This includes all changes in the version history (accessible from the footer of the mobile app).
 
-### Mobile app > Open DEV app
-
-Opens the latest version of the DEV (development) app. This includes undocumented and experimental changes.
-
 ### Mobile app > Add Editor to Spreadsheet
 
 Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
@@ -40,6 +36,43 @@ The steps below assume that you are already a Project Principal:
 6. Click the **Save** button
 7. This user is now allowed to access the **STABLE** version of the app: **Kaicycle App > Mobile App > Open STABLE app**
 8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > Open DEV app**
+
+---
+
+### Mobile app > Open DEV app
+
+Opens the latest version of the DEV (development) app. This includes undocumented and experimental changes.
+
+### Mobile app > Add Editor to Spreadsheet
+
+See above
+
+### Mobile app > Add Test User to Google Cloud project
+
+See above
+
+### Mobile app > Add Editor to Apps Script project
+
+This is only necessary if a Mobile App user needs to access the **DEV** app.
+
+The following steps will provide access to the "Kaicycle Run Mobile Mk1" **Apps Script** project, which is linked to the spreadsheet as a code library.
+
+Note: only existing **Spreadsheet App Users** can add new ones. If you wish to become a **Spreadsheet App User** please ask an existing **Spreadsheet App User** to add you. Alternatively, [ask the developer to add you](mailto:dotherightthingnz@gmail.com?subject=[Github]%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20a%20spreadsheet%20app%20user).
+
+1. **Kaicycle App > Share > Add a Spreadsheet App User**
+2. This will open the Apps Script project overview screen
+3. Click the **Share this project with others** button (top right)
+4. Click the **Add people, groups and calendar events** search field
+5. Type or paste one or more email addresses
+6. Open the **Viewer/Editor** dropdown and select **Editor**
+7. Click the **Done** button
+
+Note:
+
+* **Viewer** access only provides access to the STABLE (deployed) version of the app: **Kaicycle App > Mobile App > Open STABLE app**
+* **Editor** also provides access to the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > Open DEV app**
+
+---
 
 ### Mobile app > Add Project Principal to Google Cloud project
 

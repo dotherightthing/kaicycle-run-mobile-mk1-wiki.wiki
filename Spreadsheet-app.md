@@ -25,13 +25,13 @@ Note: only existing **Spreadsheet App Users** can add new ones. If you wish to b
 3. Click the **Share this project with others** button (top right)
 4. Click the **Add people, groups and calendar events** search field
 5. Type or paste one or more email addresses
-6. Open the **Viewer/Editor** dropdown and select **Editor**
+6. Open the **Viewer/Editor** dropdown and select **Viewer**
 7. Click the **Done** button
 
 Note:
 
-* **Viewer** access only provides access to the STABLE (deployed) version of the app: **Kaicycle App > Mobile App > Open Stable App**
-* **Editor** also provides access to the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > Open Dev App**
+* **Viewer** access only provides access to the STABLE (deployed) version of the app: **Kaicycle App > Mobile App > Open STABLE app**
+* **Editor** also provides access to the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > Open DEV app**
 
 ## Features
 
