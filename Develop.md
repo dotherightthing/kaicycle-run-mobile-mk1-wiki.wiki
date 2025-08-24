@@ -6,13 +6,13 @@ Information for developers.
 
 ## "Kaicycle App" menu items
 
-### Develop > Apps Script project - App
+### Develop > App - Apps Script project
 
 Opens the Apps Script project for the app. This is where the app code is hosted.
 
 Please [email the developer to request access](mailto:dotherightthingnz@gmail.com?subject=%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20developer).
 
-### Develop > Github repository - App
+### Develop > App - Github repository
 
 Opens the Github repository, the source of truth. This is a private repository which contains the app code and technical documentation.
 
@@ -20,15 +20,15 @@ Please [email the developer to request access](mailto:dotherightthingnz@gmail.co
 
 ---
 
-### Develop > Spreadsheet - Master
+### Develop > Master Spreadsheet
 
-This is Kaicycle's copy of the spreadsheet.
+This is Kaicycle's copy of the Spreadsheet.
 
-### Develop > Apps Script project - Master spreadsheet
+### Develop > Master Spreadsheet - Apps Script project
 
-Opens the Apps Script project for the spreadsheet. This is where the spreadsheet connects to the app.
+Opens the Apps Script project for the Master Spreadsheet. This is where the Master Spreadsheet connects to the app.
 
-After publishing a new version of the app, update the version the spreadsheet is using:
+After publishing a new version of the app, update the version the Master Spreadsheet is using:
 
 1. Open menu item
 2. Open **Editor** (left hand nav bar)
@@ -39,21 +39,29 @@ After publishing a new version of the app, update the version the spreadsheet is
 
 ---
 
-### Develop > Spreadsheet - Test
+### Develop > Test Spreadsheet
 
 This is an editable copy of the spreadsheet used for testing.
 
-### Develop > Apps Script project - Unit Tests
+### Develop > Test Spreadsheet - Apps Script project
+
+Opens the Apps Script project for the Test Spreadsheet. This is where the Test Spreadsheet connects to the app.
+
+The Test Spreadsheet always uses the `head` version of `KaicycleRunMobileMk1`.
+
+---
+
+### Develop > Unit Tests - Apps Script project
 
 TODO
 
-### Develop > Run Unit Tests
+### Develop > Unit Tests - Run
 
 TODO
 
 ---
 
-### Develop > Github repository - Wiki
+### Develop > Wiki - Github repository
 
 Opens the public wiki for the app. The wiki is automatically updated whenever code is pushed to the app repository.
 

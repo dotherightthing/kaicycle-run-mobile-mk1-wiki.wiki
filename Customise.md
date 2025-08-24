@@ -84,5 +84,5 @@ A side effect of changing the dropdown values is that many cells that have alrea
 2. Load the relevant run
 3. Locate the relevant collection
 4. Select a value from the dropdown or toggle a checkbox
-5. **Kaicycle Help > Develop > Spreadsheet - Master**
+5. **Kaicycle Help > Develop > Master Spreadsheet**
 6. Review the cell used by this collection and date and verify that the selected value is shown there.
