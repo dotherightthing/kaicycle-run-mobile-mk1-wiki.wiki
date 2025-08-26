@@ -50,7 +50,7 @@ Note: Please do not edit the dropdowns directly. The Mobile App will not functio
 
 `appConfig` is located in `Main.js` and as such is only accessible to developers.
 
-The table below lists the properties of `appConfig`. This is an extract from the full developer documentation in `MAN.md`.
+The table below lists the properties of `appConfig`. This is an extract from the full developer documentation in [MAN.md](https://github.com/dotherightthing/kaicycle-run-mobile-mk1/blob/main/MAN.md).
 
 <!--- @@inject: ../Extracted/appConfig.md --->
 
