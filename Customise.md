@@ -40,12 +40,6 @@ Note: Please do not edit the dropdowns directly. The Mobile App will not functio
 
 <!-- TODO: In Kaicycle App Variables, Replace SS with SA (Spreadsheet App) and App with MA (Mobile App), or remove explanations as they are now in this wiki -->
 
-#### Columns
-
-| Variable        | Purpose                                                                                                               | Edit                         |
-| --------------- | --------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
-| NRColumnHeaders | Used by the Mobile App to retrieve columns data; used by both the Mobile and Spreadsheet Apps to isolate date columns | Text (must match run sheets) |
-
 #### Other - appConfig
 
 The app config object is located in `src/appConfig.json.html` and as such is only accessible to developers.
@@ -58,6 +52,7 @@ The table below lists the properties of `appConfig`. This is an extract from the
 | -------------- | ------------------------------------------------------------------------------------------------------------ | -------- |
 | appName        | Name of the app (used by KrmPage.getMailtoLink).                                                             | Dev only |
 | cloudProjectId | Cloud Project ID (used to generate menu links to the Google Cloud project).                                  | Dev only |
+| columnHeaders  | Text which appears at the top of important spreadsheet columns.                                              | Dev only |
 | companyName    | Company name (used by KrmPage).                                                                              | Dev only |
 | dateFormat     | Display format of collection dates in the spreadsheet (used by KrmPage, KrmRun).                             | Dev only |
 | debug          | Toggle debugging messages (used by KrmCache, KrmPage, KrmSheet).                                             | Dev only |
