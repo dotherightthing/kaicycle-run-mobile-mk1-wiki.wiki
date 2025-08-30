@@ -47,6 +47,8 @@ Opens the Apps Script project for the Master Spreadsheet.
 
 The Master Spreadsheet connects to the App's Apps Scripts project by importing `KaicycleRunMobileMk1` as a Google Apps Script Library.
 
+App functions are called by **Triggers** which fire when the spreadsheet is opened or edited.
+
 After publishing a new version of the app, update the version the Master Spreadsheet is using:
 
 1. Open menu item
@@ -69,6 +71,8 @@ This is an editable copy of the spreadsheet used for testing.
 Opens the Apps Script project for the Test Spreadsheet.
 
 The Test Spreadsheet connects to the App's Apps Scripts project by importing `KaicycleRunMobileMk1` as a Google Apps Script Library.
+
+App functions are called by **Triggers** which fire when the spreadsheet is opened or edited.
 
 The Test Spreadsheet always uses the `head` (latest) version of `KaicycleRunMobileMk1`.
 
