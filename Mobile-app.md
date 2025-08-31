@@ -16,27 +16,6 @@ Opens a link to Google's instructions to **Share a spreadsheet with specific peo
 
 The STABLE (published) app reads from and writes to the Master Spreadsheet, so please add the user as an **Editor**.
 
-### Mobile app > Google Cloud project - Add Test User
-
-This opens the "kaicycle-run-mobile-mk1" **Google Cloud** Audience page, where **Test Users** are managed.
-
-Note: Because the Google Cloud instance is not linked to a paid **Google Workspace** account managed by an **organisation**, the app is not **published**. This is because publishing the app would open up access to any **External** user - i.e. anyone with a Gmail account. While the app remains unpublished it has a status of **Testing**, which means that only **Test Users** can access it. It would be safe to publish the app if access could be limited to **Internal** users, however this would require a paid Google Workspace account, with each app user requiring a license to use that workspace.
-
-Adding a new **Test User** is done by a **Project Principal**, which is someone who has access to the GCP (Google Cloud Platform).
-
-The steps below assume that you are already a Project Principal:
-
-1. Click menu item
-2. The Google Cloud console will open
-3. Scroll down to **OAuth user cap** and **Test users**
-4. Click the **Add users** button
-5. Enter an email address into the input field
-6. Click the **Save** button
-7. This user is now allowed to access the **STABLE** version of the app: **Kaicycle App > Mobile App > App - Open STABLE Mobile app**
-8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > App - Open DEV Mobile app**
-
----
-
 ### Mobile app > App - Open DEV Mobile app
 
 Opens the latest version of the DEV (development) app. This includes undocumented and experimental changes.
@@ -46,10 +25,6 @@ Opens the latest version of the DEV (development) app. This includes undocumente
 Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
 
 The DEV (development) app reads from and writes to the Test Spreadsheet, so please add the user as an **Editor**.
-
-### Mobile app > Google Cloud project - Add Test User
-
-See above
 
 ### Mobile app > App - Apps Script project - Add Editor
 
@@ -86,3 +61,22 @@ The steps below assume that you are already a Project Principal:
 5. Select the relevant match
 6. Select **Quick Access > Basic > Editor** from **Role** dropdown
 7. Click the **Save** button
+
+### Mobile app > Google Cloud project - Add Test User
+
+This opens the "kaicycle-run-mobile-mk1" **Google Cloud** Audience page, where **Test Users** are managed.
+
+Note: Because the Google Cloud instance is not linked to a paid **Google Workspace** account managed by an **organisation**, the app is not **published**. This is because publishing the app would open up access to any **External** user - i.e. anyone with a Gmail account. While the app remains unpublished it has a status of **Testing**, which means that only **Test Users** can access it. It would be safe to publish the app if access could be limited to **Internal** users, however this would require a paid Google Workspace account, with each app user requiring a license to use that workspace.
+
+Adding a new **Test User** is done by a **Project Principal**, which is someone who has access to the Cloud Project.
+
+The steps below assume that you are already a Project Principal:
+
+1. Click menu item
+2. The Google Cloud console will open
+3. Scroll down to **OAuth user cap** and **Test users**
+4. Click the **Add users** button
+5. Enter an email address into the input field
+6. Click the **Save** button
+7. This user is now allowed to access the **STABLE** version of the app: **Kaicycle App > Mobile App > App - Open STABLE Mobile app**
+8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > App - Open DEV Mobile app**. This can be overcome by adding the user as an Editor: **Mobile app > App - Apps Script project - Add Editor**
