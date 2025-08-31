@@ -84,13 +84,15 @@ Please [email the developer to request access](mailto:dotherightthingnz@gmail.co
 
 ### Develop > Unit Tests - Apps Script project
 
-Opens the Apps Script project for the Unit Tests. 
+Opens the Apps Script project for the Unit Tests.
 
 The Unit Tests connect to the main app by importing `KaicycleRunMobileMk1` and `QUnitGS2` as Google Apps Script Libraries.
 
 The Test Spreadsheet always uses the `head` (latest) version of `KaicycleRunMobileMk1`.
 
 `Code.js` calls methods in the main app via the `testKrm~` functions in the main app's `Middleware.js`.
+
+Note: The user must be an **Editor** of the Unit Tests project otherwise the tests will not run.
 
 Please [email the developer to request access](mailto:dotherightthingnz@gmail.com?subject=%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20developer).
 
