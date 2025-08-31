@@ -151,36 +151,6 @@ Note: only existing **Spreadsheet App Users** can add new ones. If you wish to b
 
 ---
 
-### Manage users > Master Spreadsheet - Add Editor
-
-Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
-
-Please add the user as an **Editor**.
-
-### Manage users > Test Spreadsheet - Add Editor
-
-Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
-
-Please add the user as an **Editor**.
-
----
-
-### Manage users > Cloud Project Audience - Add Project Principal
-
-This opens the "kaicycle-run-mobile-mk1" **Google Cloud** project, where **Project Principals** (Admins) are managed. Only **Project Principals** are able to add **Test Users** (see below).
-
-If you wish to become a **Project Principal**, please [ask the developer to add you](mailto:dotherightthingnz@gmail.com?subject=[Github]%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20a%20Project%20Principal)
-
-The steps below assume that you are already a Project Principal:
-
-1. Click menu item
-2. Click the **Grant access** button
-3. Focus the **New pricipals** field (under **Add principals** heading)
-4. Type an email address
-5. Select the relevant match
-6. Select **Quick Access > Basic > Editor** from **Role** dropdown
-7. Click the **Save** button
-
 ### Manage users > Cloud Project Audience - Add Test User
 
 This opens the `kaicycle-run-mobile-mk1` **Google Cloud** Project Audience page, where **Test Users** are managed.
@@ -201,3 +171,27 @@ The steps below assume that you are already a Project Principal:
 8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > Mobile app - DEV version**. This can be overcome by adding the user as an Editor: **Manage users > App - Apps Script project - Add Editor**
 
 Note: removing a Test User does not appear to revoke their ability to load the app even though the UI flow states that it will.
+
+### Manage users > Cloud Project IAM - Add Project Principal
+
+This opens the "kaicycle-run-mobile-mk1" **Google Cloud** project, where **Project Principals** (Admins) are managed. Only **Project Principals** are able to add **Test Users** (see below).
+
+If you wish to become a **Project Principal**, please [ask the developer to add you](mailto:dotherightthingnz@gmail.com?subject=[Github]%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20a%20Project%20Principal)
+
+The steps below assume that you are already a Project Principal:
+
+1. Click menu item
+2. Click the **Grant access** button
+3. Focus the **New pricipals** field (under **Add principals** heading)
+4. Type an email address
+5. Select the relevant match
+6. Select **Quick Access > Basic > Editor** from **Role** dropdown
+7. Click the **Save** button
+
+---
+
+### Manage users > Spreadsheet - Add Editor
+
+Opens a link to Google's instructions to **Share a spreadsheet with specific people**.
+
+Please add the user as an **Editor**.
