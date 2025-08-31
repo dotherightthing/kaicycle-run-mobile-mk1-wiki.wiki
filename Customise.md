@@ -57,7 +57,7 @@ The table below lists the properties of `appConfig`. This is an extract from the
 | dateFormat     | Display format of collection dates in the spreadsheet (used by KrmPage, KrmRun).                             | Dev only |
 | debug          | Toggle debugging messages (used by KrmCache, KrmPage, KrmSheet).                                             | Dev only |
 | definitions    | Expansions for abbreviations used in the spreadsheet (used by KrmCollection, KrmPage).                       | Dev only |
-| deploymentIds  | used by Spreadsheet App menu, KrmApp.env                                                                     | Dev only |
+| deploymentIds  | used by Spreadsheet App menu, appEnv                                                                         | Dev only |
 | developerEmail | Email address of the person who manages this app (used by KrmPage).                                          | Dev only |
 | favicon        | URL of image to show when bookmarking the page (used by KrmPage).                                            | Dev only |
 | links          | URLs (used by Spreadsheet App menu and KrmPage).                                                             | Dev only |
@@ -65,8 +65,8 @@ The table below lists the properties of `appConfig`. This is an extract from the
 | mapLocale      | City and country information passed to Google Maps along with the address (used by KrmRun, KrmUiCollection). | Dev only |
 | runExtrasLabel | Label for the checkbox which appears below the run dropdowns in the Mobile App (used by KrmPage).            | Dev only |
 | runGroups      | Run groups, one per spreadsheet sheet (used by Spreadsheet App menu, KrmPage, KrmSpreadsheet).               | Dev only |
-| scriptIds      | IDs of the various Apps Scripts projects (used by Spreadsheet App menu, KrmApp.env)                          | Dev only |
-| spreadsheetIds | ID of each spreadsheet as taken from its URL (used by Spreadsheet App menu, KrmApp.env)                      | Dev only |
+| scriptIds      | IDs of the various Apps Scripts projects (used by Spreadsheet App menu, appEnv)                              | Dev only |
+| spreadsheetIds | ID of each spreadsheet as taken from its URL (used by Spreadsheet App menu, appEnv)                          | Dev only |
 | title          | Title of the app (used by KrmPage).                                                                          | Dev only |
 
 <!--- @@inject-end: ../Extracted/appConfig.md --->
