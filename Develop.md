@@ -37,11 +37,11 @@ After clearing the cache, you will need to quit and reopen the app (or refresh t
 
 ---
 
-### Develop > Master Spreadsheet
+### Develop > Spreadsheet - Master
 
 This is Kaicycle's copy of the Spreadsheet.
 
-### Develop > Master Spreadsheet - Apps Script project
+### Develop > Spreadsheet - Master - Apps Script project
 
 Opens the Apps Script project for the Master Spreadsheet.
 
@@ -62,11 +62,11 @@ After publishing a new version of the app, update the version the Master Spreads
 
 ---
 
-### Develop > Test Spreadsheet
+### Develop > Spreadsheet - Test
 
 This is an editable copy of the spreadsheet used for testing.
 
-### Develop > Test Spreadsheet - Apps Script project
+### Develop > Spreadsheet - Test - Apps Script project
 
 Opens the Apps Script project for the Test Spreadsheet.
 
