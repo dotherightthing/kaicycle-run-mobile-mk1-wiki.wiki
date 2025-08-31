@@ -5,7 +5,7 @@
 The app is one codebase which offers different features depending on how it is accessed:
 
 1. The mobile app is a smartphone-friendly interface which reads from and writes to the spreadsheet.
-2. The spreadsheet app adds enhancements to the spreadsheet, including checkboxes, generated dropdown menus and the **Kaicycle App** menu.
+2. The spreadsheet app is a set of spreadsheet enhancements, including checkboxes, generated dropdown menus and the **Kaicycle App** menu.
 
 ## "Kaicycle App" menu items
 
@@ -21,13 +21,13 @@ Opens the latest version of the DEV (development) app. This includes undocumente
 
 The DEV version interacts with the Test spreadsheet.
 
-### Launch > Spreadsheet - Master
+### Launch > Spreadsheet - Master version
 
 Opens the Master version of the spreadsheet, with app enhancements.
 
 The Master version of the spreadsheet is the data source for the STABLE version of the app.
 
-### Launch > Spreadsheet - Test
+### Launch > Spreadsheet - Test version
 
 Opens the Test version of the spreadsheet, with app enhancements.
 

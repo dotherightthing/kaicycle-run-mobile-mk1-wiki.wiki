@@ -39,7 +39,7 @@ After clearing the cache, you will need to quit and reopen the app (or refresh t
 
 ### Develop > Spreadsheet - Master
 
-This is Kaicycle's copy of the Spreadsheet.
+Opens Kaicycle's copy of the Spreadsheet.
 
 ### Develop > Spreadsheet - Master - Apps Script project
 
@@ -64,7 +64,7 @@ After publishing a new version of the app, update the version the Master Spreads
 
 ### Develop > Spreadsheet - Test
 
-This is an editable copy of the spreadsheet used for testing.
+Opens a copy of the spreadsheet used for testing.
 
 ### Develop > Spreadsheet - Test - Apps Script project
 
@@ -98,7 +98,7 @@ Please [email the developer to request access](mailto:dotherightthingnz@gmail.co
 
 ### Develop > Unit Tests - Github repository
 
-This is a private repository which contains the unit tests for the app code and technical documentation.
+Opens a private repository which contains the unit tests for the app code and technical documentation.
 
 Please [email the developer to request access](mailto:dotherightthingnz@gmail.com?subject=%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20developer).
 
@@ -112,4 +112,4 @@ Unit tests run on a combination of fixed settings and live spreadsheet data from
 
 ### Develop > Wiki - Github repository
 
-This is a public repository. It contains a wiki which is automatically updated whenever code is pushed to the App's private Github repository.
+Opens a public repository containing a wiki which is automatically updated whenever code is pushed to the App's private Github repository.
