@@ -6,19 +6,75 @@ Giving users access to the app involves granting them multiple types of permissi
 
 ### Mobile App - STABLE version
 
-1. Permission to load the app, because its status is 'Testing' not 'In Production': **Manage users > Google Cloud project - Add Test User**. Otherwise, when the user tries to grant the app permission to access their (Kaicycle's) data on Google they will see the error `Access blocked: Kaicycle Run Mobile Mk1 has not completed the Google verification process`.
-2. Permission to edit the MASTER spreadsheet, because the app does: **Manage users > Master Spreadsheet - Add Editor**. Otherwise, when the user loads the STABLE app URL they will see the error: `Exception: You do not have permission to access the requested document. (line 92, file "Classes/KrmApp")`.
+#### 1. Permission to load the app
+
+**Manage users > Cloud Project Audience - Add Test User**
+
+This is required because the app's status is 'Testing' not 'In Production'
+
+If permission is not granted, when the user tries to grant the app permission to access their (Kaicycle's) data on Google they will see this error:
+
+> Access blocked: Kaicycle Run Mobile Mk1 has not completed the Google verification process
+
+#### 2. Permission to edit the MASTER spreadsheet
+
+**Manage users > Master Spreadsheet - Add Editor**
+
+This is required because the app edits the MASTER spreadsheet on the user's behalf.
+
+If permission is not granted, when the user loads the STABLE app URL they will see this error:
+
+> Exception: You do not have permission to access the requested document. (line 92, file "Classes/KrmApp")
 
 ### Mobile App - DEV version
 
-1. Permission to load the app, because its status is 'Testing' not 'In Production': **Manage users > Google Cloud project - Add Test User**. Otherwise, when the user tries to grant the app permission to access their (Kaicycle's) data on Google they will see the error `Access blocked: Kaicycle Run Mobile Mk1 has not completed the Google verification process`.
-2. Permission to edit the TEST spreadsheet, because the app does: **Manage users > Test Spreadsheet - Add Editor**. Otherwise, when the user loads the DEV app URL they will see the error: `Exception: You do not have permission to access the requested document. (line 92, file "Classes/KrmApp")`.
-3. Permission to access test deployments of the app code, because the DEV version has not been published: **Manage users > App - Apps Script project - Add Editor**. Otherwse, when the user loads the DEV app URL they will see the error: `You need access`
+#### 1. Permission to load the app
+
+**Manage users > Cloud Project Audience - Add Test User**
+
+This is required because because the app's status is 'Testing' not 'In Production'
+
+If permission is not granted, when the user tries to grant the app permission to access their (Kaicycle's) data on Google they will see this error:
+
+> Access blocked: Kaicycle Run Mobile Mk1 has not completed the Google verification process
+
+#### 2. Permission to edit the TEST spreadsheet
+
+**Manage users > Test Spreadsheet - Add Editor**.
+
+This is required because the app edits the TEST spreadsheet on the user's behalf.
+
+If permission is not granted, when the user loads the DEV app URL they will see this error:
+
+> Exception: You do not have permission to access the requested document. (line 92, file "Classes/KrmApp")
+
+#### 3. Permission to access test deployments of the app code
+
+**Manage users > App - Apps Script project - Add Editor**
+
+This is required because the DEV version has not been published.
+
+If permission is not granted, when the user loads the DEV app URL they will see this error:
+
+> You need access
 
 ### Spreadsheet App - MASTER spreadsheet
 
-1. Permission to view the App's Apps Script project, because the spreadsheet menu calls functions from it: **Manage users > App - Apps Script project - Add Editor** - (but **Viewer** will suffice). Otherwise, when the user clicks on a menu item they will see the error: `Library with identifier KaicycleRunMobileMk1 is missing (perhaps it was deleted, or maybe you don't have read access?)`.
-2. Permission to edit the MASTER spreadsheet, because some menu items alter the spreadsheet: **Manage users > Test Spreadsheet - Add Editor**
+#### 1. Permission to view the App's Apps Script project
+
+**Manage users > App - Apps Script project - Add Editor** - (but **Viewer** will suffice)
+
+This is required because the spreadsheet menu calls functions from it.
+
+If permission is not granted, when the user clicks on a menu item they will see this error: 
+
+> Library with identifier KaicycleRunMobileMk1 is missing (perhaps it was deleted, or maybe you don't have read access?)
+
+#### 2. Permission to edit the MASTER spreadsheet
+
+**Manage users > Test Spreadsheet - Add Editor**
+
+This is required because some menu items alter the spreadsheet.
 
 In addition the **user** will also need to grant **Authorisation** to the app, so that it can read from the MASTER spreadsheet:
 
@@ -35,8 +91,21 @@ In addition the **user** will also need to grant **Authorisation** to the app, s
 
 ### Spreadsheet App - TEST spreadsheet
 
-1. Permission to view the App's Apps Script project, because the spreadsheet menu calls functions from it: **Manage users > App - Apps Script project - Add Editor** - (but **Viewer** will suffice). Otherwise, when the user clicks on a menu item they will see the error: `Library with identifier KaicycleRunMobileMk1 is missing (perhaps it was deleted, or maybe you don't have read access?)`.
-2. Permission to edit the TEST spreadsheet, because some menu items alter the spreadsheet: **Manage users > Test Spreadsheet - Add Editor**
+#### 1. Permission to view the App's Apps Script project
+
+**Manage users > App - Apps Script project - Add Editor** - (but **Viewer** will suffice)
+
+This is required because the spreadsheet menu calls functions from it
+
+If permission is not granted, when the user clicks on a menu item they will see this error: 
+
+> Library with identifier KaicycleRunMobileMk1 is missing (perhaps it was deleted, or maybe you don't have read access?)
+
+#### 2. Permission to edit the TEST spreadsheet
+
+**Manage users > Test Spreadsheet - Add Editor**
+
+This is required because some menu items alter the spreadsheet.
 
 In addition the **user** will also need to grant **Authorisation** to the app, so that it can read from the TEST spreadsheet:
 
@@ -62,10 +131,10 @@ The following steps will provide access to the "Kaicycle Run Mobile Mk1" **Apps 
 The user must be added as an Editor rather than a Viewer:
 
 * A **Viewer** can only access:
-  1. The STABLE (deployed) version of the app: **Kaicycle App > Mobile App > App - Open STABLE version**.
+  1. The STABLE (deployed) version of the app: **Kaicycle App > Mobile App > Mobile app - STABLE version**.
   2. Functioning menu items in the spreadsheet.
 * An **Editor** can also access:
-  3. the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > App - Open DEV version**.
+  3. the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > Mobile app - DEV version**.
 
 Note: only existing **Spreadsheet App Users** can add new ones. If you wish to become a **Spreadsheet App User** please ask an existing **Spreadsheet App User** to add you. Alternatively, [ask the developer to add you](mailto:dotherightthingnz@gmail.com?subject=[Github]%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20a%20spreadsheet%20app%20user).
 
@@ -93,7 +162,7 @@ Please add the user as an **Editor**.
 
 ---
 
-### Manage users > Google Cloud project - Add Project Principal
+### Manage users > Cloud Project Audience - Add Project Principal
 
 This opens the "kaicycle-run-mobile-mk1" **Google Cloud** project, where **Project Principals** (Admins) are managed. Only **Project Principals** are able to add **Test Users** (see below).
 
@@ -109,7 +178,7 @@ The steps below assume that you are already a Project Principal:
 6. Select **Quick Access > Basic > Editor** from **Role** dropdown
 7. Click the **Save** button
 
-### Manage users > Google Cloud project - Add Test User
+### Manage users > Cloud Project Audience - Add Test User
 
 This opens the `kaicycle-run-mobile-mk1` **Google Cloud** Project Audience page, where **Test Users** are managed.
 
@@ -125,7 +194,7 @@ The steps below assume that you are already a Project Principal:
 4. Click the **Add users** button
 5. Enter an email address into the input field
 6. Click the **Save** button
-7. This user is now allowed to access the **STABLE** version of the app: **Kaicycle App > Mobile App > App - Open STABLE version**
-8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > App - Open DEV version**. This can be overcome by adding the user as an Editor: **Manage users > App - Apps Script project - Add Editor**
+7. This user is now allowed to access the **STABLE** version of the app: **Kaicycle App > Mobile App > Mobile app - STABLE version**
+8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > Mobile app - DEV version**. This can be overcome by adding the user as an Editor: **Manage users > App - Apps Script project - Add Editor**
 
 Note: removing a Test User does not appear to revoke their ability to load the app even though the UI flow states that it will.

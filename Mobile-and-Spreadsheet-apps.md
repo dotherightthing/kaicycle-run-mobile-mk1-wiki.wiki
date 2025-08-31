@@ -9,22 +9,22 @@ The app is one codebase which offers different features depending on how it is a
 
 ## "Kaicycle App" menu items
 
-### Mobile and Spreadsheet apps > App - Open STABLE version
+### Mobile and Spreadsheet apps > Mobile app - STABLE version
 
 Opens the latest version of the STABLE (published) app. This includes all changes listed in the version history (accessible from the **Version history** menu item, or the footer of the mobile app).
 
 The STABLE version interacts with the Master spreadsheet.
 
-### Mobile and Spreadsheet apps > App - Open DEV version
+### Mobile and Spreadsheet apps > Mobile app - DEV version
 
 Opens the latest version of the DEV (development) app. This includes undocumented and experimental changes.
 
 The DEV version interacts with the Test spreadsheet.
 
-### Mobile and Spreadsheet apps > Master Spreadsheet
+### Mobile and Spreadsheet apps > Spreadsheet - Master
 
 The Master version of the spreadsheet is the data source for the STABLE version of the app.
 
-### Mobile and Spreadsheet apps > Test Spreadsheet
+### Mobile and Spreadsheet apps > Spreadsheet - Test
 
 The Test version of the spreadsheet is the data source for the DEV version of the app.

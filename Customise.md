@@ -102,7 +102,7 @@ A side effect of changing the dropdown values is that many cells that have alrea
 
 #### Test your changes
 
-1. **Kaicycle Help > Mobile app > App - Open STABLE version**
+1. **Kaicycle Help > Mobile and Spreadsheet apps > Mobile app - STABLE version**
 1. Load the relevant run
 1. Locate the relevant collection
 1. Select a value from the dropdown or toggle a checkbox
