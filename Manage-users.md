@@ -8,17 +8,17 @@ Giving users access to the app involves granting them multiple types of permissi
 
 #### 1. Permission to load the app
 
-**Manage users > Cloud Project Audience - Add Test User**
-
 This is required because the app's status is 'Testing' not 'In Production'
 
 If permission is not granted, when the user tries to grant the app permission to access their (Kaicycle's) data on Google they will see this error:
 
 > Access blocked: Kaicycle Run Mobile Mk1 has not completed the Google verification process
 
-#### 2. Permission to edit the MASTER spreadsheet
+To add permission:
 
-**Manage users > Master Spreadsheet - Add Editor**
+Manage users > Cloud Project Audience - Add Test User
+
+#### 2. Permission to edit the MASTER spreadsheet
 
 This is required because the app edits the MASTER spreadsheet on the user's behalf.
 
@@ -26,11 +26,13 @@ If permission is not granted, when the user loads the STABLE app they will see t
 
 > Exception: You do not have permission to access the requested document. (line 92, file "Classes/KrmApp")
 
+To add permission:
+
+Manage users > Master Spreadsheet - Add Editor
+
 ### Mobile App - DEV version
 
 #### 1. Permission to load the app
-
-**Manage users > Cloud Project Audience - Add Test User**
 
 This is required because because the app's status is 'Testing' not 'In Production'
 
@@ -38,9 +40,11 @@ If permission is not granted, when the user tries to grant the app permission to
 
 > Access blocked: Kaicycle Run Mobile Mk1 has not completed the Google verification process
 
-#### 2. Permission to edit the TEST spreadsheet
+To add permission:
 
-**Manage users > Test Spreadsheet - Add Editor**.
+Manage users > Cloud Project Audience - Add Test User
+
+#### 2. Permission to edit the TEST spreadsheet
 
 This is required because the app edits the TEST spreadsheet on the user's behalf.
 
@@ -48,9 +52,11 @@ If permission is not granted, when the user loads the DEV app they will see this
 
 > Exception: You do not have permission to access the requested document. (line 92, file "Classes/KrmApp")
 
-#### 3. Permission to access test deployments of the app code
+To add permission:
 
-**Manage users > App - Apps Script project - Add Editor**
+Manage users > Test Spreadsheet - Add Editor
+
+#### 3. Permission to access test deployments of the app code
 
 This is required because the DEV version has not been published.
 
@@ -58,11 +64,13 @@ If permission is not granted, when the user loads the DEV app they will see this
 
 > You need access
 
+To add permission:
+
+Manage users > App - Apps Script project - Add Editor
+
 ### Spreadsheet App - MASTER spreadsheet
 
 #### 1. Permission to view the App's Apps Script project
-
-**Manage users > App - Apps Script project - Add Editor** - (but **Viewer** will suffice)
 
 This is required because the spreadsheet menu calls functions from it.
 
@@ -70,11 +78,17 @@ If permission is not granted, when the user clicks on a menu item they will see 
 
 > Library with identifier KaicycleRunMobileMk1 is missing (perhaps it was deleted, or maybe you don't have read access?)
 
+To add permission:
+
+Manage users > App - Apps Script project - Add Editor *(but Viewer will suffice)*
+
 #### 2. Permission to edit the MASTER spreadsheet
 
-**Manage users > Test Spreadsheet - Add Editor**
-
 This is required because some menu items alter the spreadsheet.
+
+To add permission:
+
+Manage users > Test Spreadsheet - Add Editor
 
 In addition the **user** will also need to grant **Authorisation** to the app, so that it can read from the MASTER spreadsheet:
 
@@ -93,19 +107,23 @@ In addition the **user** will also need to grant **Authorisation** to the app, s
 
 #### 1. Permission to view the App's Apps Script project
 
-**Manage users > App - Apps Script project - Add Editor** - (but **Viewer** will suffice)
-
 This is required because the spreadsheet menu calls functions from it
 
 If permission is not granted, when the user clicks on a menu item they will see this error: 
 
 > Library with identifier KaicycleRunMobileMk1 is missing (perhaps it was deleted, or maybe you don't have read access?)
 
+To add permission:
+
+Manage users > App - Apps Script project - Add Editor *(but Viewer will suffice)*
+
 #### 2. Permission to edit the TEST spreadsheet
 
-**Manage users > Test Spreadsheet - Add Editor**
-
 This is required because some menu items alter the spreadsheet.
+
+To add permission:
+
+Manage users > Test Spreadsheet - Add Editor
 
 In addition the **user** will also need to grant **Authorisation** to the app, so that it can read from the TEST spreadsheet:
 
