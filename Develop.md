@@ -4,7 +4,7 @@
 
 Information for developers.
 
-## "Kaicycle App" menu items
+## Kaicycle App menu items
 
 ### Develop > App - Apps Script project
 

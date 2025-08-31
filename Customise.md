@@ -4,7 +4,7 @@
 
 Some parts of the app can be customised without involving a developer.
 
-## "Kaicycle App" menu items
+## Kaicycle App menu items
 
 ### Customise > App - Edit variables
 

@@ -7,7 +7,7 @@ The app is one codebase which offers different features depending on how it is a
 1. The mobile app is a smartphone-friendly interface which reads from and writes to the spreadsheet.
 2. The spreadsheet app is a set of spreadsheet enhancements, including checkboxes, generated dropdown menus and the **Kaicycle App** menu.
 
-## "Kaicycle App" menu items
+## Kaicycle App menu items
 
 ### Launch > Mobile app - STABLE version
 

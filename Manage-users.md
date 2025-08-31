@@ -120,7 +120,7 @@ In addition the **user** will also need to grant **Authorisation** to the app, s
 9. Scroll down to the bottom
 10. Click the **Continue** button
 
-## "Kaicycle App" menu items
+## Kaicycle App menu items
 
 ### Manage users > App - Apps Script project - Add Editor
 

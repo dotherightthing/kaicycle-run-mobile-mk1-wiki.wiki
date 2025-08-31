@@ -6,7 +6,7 @@ Welcome to the Kaicycle App Wiki.
 
 Please select a page from the sidebar.
 
-`"Kaicycle App" menu items` refers to the extra "Kaicycle App" menu which the app adds to the spreadsheet.
+`Kaicycle App menu items` refers to the extra "Kaicycle App" menu which the app adds to the spreadsheet.
 
 ## Search
 

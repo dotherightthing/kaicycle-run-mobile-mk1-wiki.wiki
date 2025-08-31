@@ -1,6 +1,6 @@
 # Version history
 
-## "Kaicycle App" menu items
+## Kaicycle App menu items
 
 ### Version history
 
