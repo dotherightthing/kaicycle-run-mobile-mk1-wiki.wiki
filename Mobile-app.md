@@ -8,7 +8,7 @@ The mobile app is a smartphone-friendly interface which reads from and writes to
 
 ### Mobile app > App - Open STABLE Mobile app
 
-Opens the latest version of the STABLE (published) app. This includes all changes in the version history (accessible from the footer of the mobile app).
+Opens the latest version of the STABLE (published) app. This includes all changes listed in the version history (accessible from the footer of the mobile app).
 
 ### Mobile app > Master Spreadsheet - Add Editor
 

@@ -12,7 +12,7 @@ Opens a link to Google's instructions to **Share a spreadsheet with specific peo
 
 Please add the user as an **Editor**.
 
-The app reads and writes spreadsheet data, so **both mobile app users and spreadsheet users need permission to edit the spreadsheet**.
+The app reads and writes spreadsheet data, so users need permission to edit the spreadsheet.
 
 ### Spreadsheet app > App - Apps Script project - Add Editor
 
