@@ -18,6 +18,8 @@ The app reads and writes spreadsheet data, so **both mobile app users and spread
 
 The following steps will provide access to the "Kaicycle Run Mobile Mk1" **Apps Script** project, which is linked to the spreadsheet as a code library.
 
+The user may be added as an **Editor** or a **Viewer**, but if access to **Mobile app > App - Open DEV Mobile app** is also required then the user must be added as an **Editor**.
+
 Note: only existing **Spreadsheet App Users** can add new ones. If you wish to become a **Spreadsheet App User** please ask an existing **Spreadsheet App User** to add you. Alternatively, [ask the developer to add you](mailto:dotherightthingnz@gmail.com?subject=[Github]%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20a%20spreadsheet%20app%20user).
 
 1. **Kaicycle App > Share > Add a Spreadsheet App User**
@@ -27,11 +29,6 @@ Note: only existing **Spreadsheet App Users** can add new ones. If you wish to b
 5. Type or paste one or more email addresses
 6. Open the **Viewer/Editor** dropdown and select **Viewer**
 7. Click the **Done** button
-
-Note:
-
-* **Viewer** access only provides access to the STABLE (deployed) version of the app: **Kaicycle App > Mobile App > App - Open STABLE Mobile app**
-* **Editor** also provides access to the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > App - Open DEV Mobile app**
 
 ## Features
 
