@@ -130,11 +130,14 @@ The following steps will provide access to the "Kaicycle Run Mobile Mk1" **Apps 
 
 The user must be added as an Editor rather than a Viewer:
 
-* A **Viewer** can only access:
-  1. The STABLE (deployed) version of the app: **Kaicycle App > Mobile App > Mobile app - STABLE version**.
-  2. Functioning menu items in the spreadsheet.
-* An **Editor** can also access:
-  3. the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > Mobile app - DEV version**.
+A **Viewer** can only access:
+
+* The STABLE (deployed) version of the app: **Kaicycle App > Mobile App > Mobile app - STABLE version**.
+* Functioning menu items in the spreadsheet.
+
+An **Editor** can also access:
+
+* The Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > Mobile app - DEV version**.
 
 Note: only existing **Spreadsheet App Users** can add new ones. If you wish to become a **Spreadsheet App User** please ask an existing **Spreadsheet App User** to add you. Alternatively, [ask the developer to add you](mailto:dotherightthingnz@gmail.com?subject=[Github]%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20a%20spreadsheet%20app%20user).
 
