@@ -20,10 +20,36 @@ Giving users access to the app involves granting them multiple types of permissi
 1. Permission to view the App's Apps Script project, because the spreadsheet menu calls functions from it: **Manage users > App - Apps Script project - Add Editor** - (but **Viewer** will suffice). Otherwise, when the user clicks on a menu item they will see the error: `Library with identifier KaicycleRunMobileMk1 is missing (perhaps it was deleted, or maybe you don't have read access?)`.
 2. Permission to edit the MASTER spreadsheet, because some menu items alter the spreadsheet: **Manage users > Test Spreadsheet - Add Editor**
 
+In addition the **user** will also need to grant **Authorisation** to the app, so that it can read from the MASTER spreadsheet:
+
+1. Open the MASTER spreadsheet
+2. An **Authorisation required** popup will appear.
+3. Select an account to sign in with
+4. You will see a message **Google hasn’t verified this app**
+5. Click the **Advanced** link
+6. Click the **Go to Kaicycle Runsheet & Rosters (unsafe)** link
+7. Scroll down to **Select what Kaicycle Runsheet & Rosters can access**
+8. Click the **Select all** checkbox
+9. Scroll down to the bottom
+10. Click the **Continue** button
+
 ### Spreadsheet App - TEST spreadsheet
 
 1. Permission to view the App's Apps Script project, because the spreadsheet menu calls functions from it: **Manage users > App - Apps Script project - Add Editor** - (but **Viewer** will suffice). Otherwise, when the user clicks on a menu item they will see the error: `Library with identifier KaicycleRunMobileMk1 is missing (perhaps it was deleted, or maybe you don't have read access?)`.
 2. Permission to edit the TEST spreadsheet, because some menu items alter the spreadsheet: **Manage users > Test Spreadsheet - Add Editor**
+
+In addition the **user** will also need to grant **Authorisation** to the app, so that it can read from the TEST spreadsheet:
+
+1. Open the TEST spreadsheet
+2. An **Authorisation required** popup will appear.
+3. Select an account to sign in with
+4. You will see a message **Google hasn’t verified this app**
+5. Click the **Advanced** link
+6. Click the **Go to Kaicycle Runsheet & Rosters (unsafe)** link
+7. Scroll down to **Select what Kaicycle Runsheet & Rosters can access**
+8. Click the **Select all** checkbox
+9. Scroll down to the bottom
+10. Click the **Continue** button
 
 ## "Kaicycle App" menu items
 
