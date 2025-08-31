@@ -6,7 +6,7 @@ The mobile app is a smartphone-friendly interface which reads from and writes to
 
 ## "Kaicycle App" menu items
 
-### Mobile app > App - Open STABLE Mobile app
+### Mobile app > App - Open STABLE version
 
 Opens the latest version of the STABLE (published) app. This includes all changes listed in the version history (accessible from the footer of the mobile app).
 
@@ -16,7 +16,7 @@ Opens a link to Google's instructions to **Share a spreadsheet with specific peo
 
 The STABLE (published) app reads from and writes to the Master Spreadsheet, so please add the user as an **Editor**.
 
-### Mobile app > App - Open DEV Mobile app
+### Mobile app > App - Open DEV version
 
 Opens the latest version of the DEV (development) app. This includes undocumented and experimental changes.
 
@@ -32,7 +32,7 @@ This is only necessary if a Mobile App user needs to access the **DEV** app.
 
 The following steps will provide access to the "Kaicycle Run Mobile Mk1" **Apps Script** project, which is linked to the spreadsheet as a code library.
 
-The user must be added as an Editor rather than a Viewer. A **Viewer** can only access the STABLE (deployed) version of the app: **Kaicycle App > Mobile App > App - Open STABLE Mobile app**. An **Editor** can also access the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > App - Open DEV Mobile app**.
+The user must be added as an Editor rather than a Viewer. A **Viewer** can only access the STABLE (deployed) version of the app: **Kaicycle App > Mobile App > App - Open STABLE version**. An **Editor** can also access the Deploy menu and in turn the DEV (`Head`) version of the app: **Kaicycle App > Mobile App > App - Open DEV version**.
 
 Note: only existing **Spreadsheet App Users** can add new ones. If you wish to become a **Spreadsheet App User** please ask an existing **Spreadsheet App User** to add you. Alternatively, [ask the developer to add you](mailto:dotherightthingnz@gmail.com?subject=[Github]%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20a%20spreadsheet%20app%20user).
 
@@ -78,5 +78,5 @@ The steps below assume that you are already a Project Principal:
 4. Click the **Add users** button
 5. Enter an email address into the input field
 6. Click the **Save** button
-7. This user is now allowed to access the **STABLE** version of the app: **Kaicycle App > Mobile App > App - Open STABLE Mobile app**
-8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > App - Open DEV Mobile app**. This can be overcome by adding the user as an Editor: **Mobile app > App - Apps Script project - Add Editor**
+7. This user is now allowed to access the **STABLE** version of the app: **Kaicycle App > Mobile App > App - Open STABLE version**
+8. The **DEV** version will show a prompt to **Request access**: **Kaicycle App > Mobile App > App - Open DEV version**. This can be overcome by adding the user as an Editor: **Mobile app > App - Apps Script project - Add Editor**

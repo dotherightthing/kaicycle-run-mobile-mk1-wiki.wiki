@@ -18,7 +18,7 @@ The app reads and writes spreadsheet data, so users need permission to edit the 
 
 The following steps will provide access to the "Kaicycle Run Mobile Mk1" **Apps Script** project, which is linked to the spreadsheet as a code library.
 
-The user may be added as an **Editor** or a **Viewer**, but if access to **Mobile app > App - Open DEV Mobile app** is also required then the user must be added as an **Editor**.
+The user may be added as an **Editor** or a **Viewer**, but if access to **Mobile app > App - Open DEV version** is also required then the user must be added as an **Editor**.
 
 Note: only existing **Spreadsheet App Users** can add new ones. If you wish to become a **Spreadsheet App User** please ask an existing **Spreadsheet App User** to add you. Alternatively, [ask the developer to add you](mailto:dotherightthingnz@gmail.com?subject=[Github]%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20a%20spreadsheet%20app%20user).
 
