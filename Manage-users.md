@@ -22,7 +22,7 @@ If permission is not granted, when the user tries to grant the app permission to
 
 This is required because the app edits the MASTER spreadsheet on the user's behalf.
 
-If permission is not granted, when the user loads the STABLE app URL they will see this error:
+If permission is not granted, when the user loads the STABLE app they will see this error:
 
 > Exception: You do not have permission to access the requested document. (line 92, file "Classes/KrmApp")
 
@@ -44,7 +44,7 @@ If permission is not granted, when the user tries to grant the app permission to
 
 This is required because the app edits the TEST spreadsheet on the user's behalf.
 
-If permission is not granted, when the user loads the DEV app URL they will see this error:
+If permission is not granted, when the user loads the DEV app they will see this error:
 
 > Exception: You do not have permission to access the requested document. (line 92, file "Classes/KrmApp")
 
@@ -54,7 +54,7 @@ If permission is not granted, when the user loads the DEV app URL they will see 
 
 This is required because the DEV version has not been published.
 
-If permission is not granted, when the user loads the DEV app URL they will see this error:
+If permission is not granted, when the user loads the DEV app they will see this error:
 
 > You need access
 
