@@ -40,36 +40,51 @@ Note: Please do not edit the dropdowns directly. The Mobile App will not functio
 
 <!-- TODO: In Kaicycle App Variables, Replace SS with SA (Spreadsheet App) and App with MA (Mobile App), or remove explanations as they are now in this wiki -->
 
-#### Other - appConfig
+#### Other - krmConfig
 
-The app config object is located in `src/appConfig.json.html` and as such is only accessible to developers.
+The app config object is located in `src/krmConfig.json.html` and as such is only accessible to developers.
 
-The table below lists the properties of `appConfig`. This is an extract from the full developer documentation in [MAN.md](https://github.com/dotherightthing/kaicycle-run-mobile-mk1/blob/main/MAN.md#appConfig).
+The table below lists the properties of `krmConfig`. This is an extract from the full developer documentation in [MAN.md](https://github.com/dotherightthing/kaicycle-run-mobile-mk1/blob/main/MAN.md#krmConfig).
 
-<!--- @@inject: ../Extracted/appConfig.md --->
+<!--- @@inject: ../Extracted/krmConfig.md --->
 
-| Variable       | Purpose                                                                                                      | Edit     |
-| -------------- | ------------------------------------------------------------------------------------------------------------ | -------- |
-| appName        | Name of the app (used by KrmPage.getMailtoLink).                                                             | Dev only |
-| cloudProjectId | Cloud Project ID (used to generate menu links to the Google Cloud project).                                  | Dev only |
-| columnHeaders  | Text which appears at the top of important spreadsheet columns.                                              | Dev only |
-| companyName    | Company name (used by KrmPage).                                                                              | Dev only |
-| dateFormat     | Display format of collection dates in the spreadsheet (used by KrmPage, KrmRun).                             | Dev only |
-| debug          | Toggle debugging messages (used by KrmCache, KrmPage, KrmSheet).                                             | Dev only |
-| definitions    | Expansions for abbreviations used in the spreadsheet (used by KrmCollection, KrmPage).                       | Dev only |
-| deploymentIds  | used by Spreadsheet App menu, appEnv                                                                         | Dev only |
-| developerEmail | Email address of the person who manages this app (used by KrmPage).                                          | Dev only |
-| favicon        | URL of image to show when bookmarking the page (used by KrmPage).                                            | Dev only |
-| links          | URLs (used by Spreadsheet App menu and KrmPage).                                                             | Dev only |
-| logo           | Url of image to display at the top of the page (used by KrmPage).                                            | Dev only |
-| mapLocale      | City and country information passed to Google Maps along with the address (used by KrmRun, KrmUiCollection). | Dev only |
-| runExtrasLabel | Label for the checkbox which appears below the run dropdowns in the Mobile App (used by KrmPage).            | Dev only |
-| runGroups      | Run groups, one per spreadsheet sheet (used by Spreadsheet App menu, KrmPage, KrmSpreadsheet).               | Dev only |
-| scriptIds      | IDs of the various Apps Scripts projects (used by Spreadsheet App menu, appEnv)                              | Dev only |
-| spreadsheetIds | ID of each spreadsheet as taken from its URL (used by Spreadsheet App menu, appEnv)                          | Dev only |
-| title          | Title of the app (used by KrmPage).                                                                          | Dev only |
+| Variable                         | Purpose                                                                                                      | Edit     |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------ | -------- |
+| appName                          | Name of the app (used by `KrmPage.getMailtoLink`).                                                           | Dev only |
+| cloudProjectId                   | Cloud Project ID (used to generate menu links to the Google Cloud project).                                  | Dev only |
+| columnHeaders                    | Text which appears at the top of important spreadsheet columns.                                              | Dev only |
+| companyName                      | Company name (used by KrmPage).                                                                              | Dev only |
+| dateFormat                       | Display format of collection dates in the spreadsheet (used by KrmPage, KrmRun).                             | Dev only |
+| debug                            | Toggle debugging messages (used by KrmCache, KrmPage, KrmSheet).                                             | Dev only |
+| definitions                      | Expansions for abbreviations used in the spreadsheet (used by KrmCollection, KrmPage).                       | Dev only |
+| definitions.b                    | Definition for 'b'                                                                                           | Dev only |
+| definitions.r                    | Definition for 'r'                                                                                           | Dev only |
+| deploymentIds                    | used by Spreadsheet App menu, krmEnv                                                                         | Dev only |
+| deploymentIds.head               | deployment ID for DEV Mobile App                                                                             | Dev only |
+| deploymentIds.pub                | deployment ID for STABLE Mobile App                                                                          | Dev only |
+| deploymentIds.test               | deployment ID for Unit Tests app                                                                             | Dev only |
+| developerEmail                   | Email address of the person who manages this app (used by KrmPage).                                          | Dev only |
+| favicon                          | URL of image to show when bookmarking the page (used by KrmPage).                                            | Dev only |
+| links                            | URLs (used by Spreadsheet App menu and KrmPage).                                                             | Dev only |
+| links.documentation              | Link for documentation                                                                                       | Dev only |
+| links.kaicycleCompostBucketGuide | Link for Kaicycle Compost Bucket Guide                                                                       | Dev only |
+| links.shareSheetHelp             | Link for Google help page about sharing a sheet                                                              | Dev only |
+| links.wiki                       | Link for wiki                                                                                                | Dev only |
+| logo                             | URL of image to display at the top of the page (used by KrmPage).                                            | Dev only |
+| mapLocale                        | City and country information passed to Google Maps along with the address (used by KrmRun, KrmUiCollection). | Dev only |
+| runExtrasLabel                   | Label for the checkbox which appears below the run dropdowns in the Mobile App (used by KrmPage).            | Dev only |
+| runGroups                        | Run groups, one per spreadsheet sheet (used by Spreadsheet App menu, KrmPage, KrmSpreadsheet).               | Dev only |
+| scriptIds                        | IDs of the various Apps Scripts projects (used by Spreadsheet App menu, krmEnv)                              | Dev only |
+| scriptIds.app                    | ID of the Apps Script project used by the app                                                                | Dev only |
+| scriptIds.unitTests              | ID of the Apps Script project used by the unitTests                                                          | Dev only |
+| scriptIds.masterSpreadsheet      | ID of the Apps Script project used by the masterSpreadsheet                                                  | Dev only |
+| scriptIds.testSpreadsheet        | ID of the Apps Script project used by the testSpreadsheet                                                    | Dev only |
+| spreadsheetIds                   | ID of each spreadsheet as taken from its URL (used by Spreadsheet App menu, krmEnv)                          | Dev only |
+| spreadsheetIds.master            | ID of the master spreadsheet                                                                                 | Dev only |
+| spreadsheetIds.test              | ID of the test spreadsheet                                                                                   | Dev only |
+| title                            | Title of the app (used by KrmPage).                                                                          | Dev only |
 
-<!--- @@inject-end: ../Extracted/appConfig.md --->
+<!--- @@inject-end: ../Extracted/krmConfig.md --->
 
 ### Customise > App - Clear cache
 
@@ -102,9 +117,9 @@ A side effect of changing the dropdown values is that many cells that have alrea
 
 #### Test your changes
 
-1. **Kaicycle Help > Launch > Mobile app - STABLE version**
+1. **Kaicycle App > Launch > Mobile app - STABLE version**
 1. Load the relevant run
 1. Locate the relevant collection
 1. Select a value from the dropdown or toggle a checkbox
-1. **Kaicycle Help > Develop > Spreadsheet - Master**
+1. **Kaicycle App > Develop > Spreadsheet - Master**
 1. Review the cell used by this collection and date and verify that the selected value is shown there.
