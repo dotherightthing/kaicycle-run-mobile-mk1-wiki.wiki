@@ -90,14 +90,32 @@ The table below lists the properties of `krmConfig`. This is an extract from the
 
 This deletes all data from the cache.
 
-The [Apps Script PropertiesService](https://developers.google.com/apps-script/reference/properties) is used to **cache** information which:
+The Apps Script PropertiesService is used to **cache** information which:
 
 - is expensive (time-consuming) for the app to query the spreadsheet for
 - needs to be accessible from different parts of the application.
 
-Clear the cache after changing the spreadsheet or if the app and spreadsheet don't match up anymore due to the cached data being stale (out of date).
+#### Cached values
+
+The following values are cached. Clear the cache after changing these values or if the app and spreadsheet don't match up anymore due to the cached data being stale (out of date).
 
 After clearing the cache, you will need to quit and reopen the app (or refresh the spreadsheet) so that the app can reinitialise with fresh data.
+
+<!--- @@inject: _Cached.md --->
+
+| Cache key              | Cached values                                                                                                                                                                                          | Source                |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------- |
+| color-codes            | Fill and text colours from cells within the Named Ranges 'NRBrandColors', 'NRDateFlags' and 'NRNonVolumes'                                                                                             | 'Run Variables' sheet |
+| column-index           | Index (number) of each relevant spreadsheet column (krmConfig.columnHeaders and visible date columns)                                                                                                  | Run sheets            |
+| column-indices         | Column numbers, grouped by run sheet                                                                                                                                                                   | Run sheets            |
+| dateheadersrange       | 'A1' location of spreadsheet cells which contain 'MMM YY' date headers, by run sheet                                                                                                                   | Run sheets            |
+| named-range-values     | Values from cells within the Named Ranges 'NRBrandColors', 'NRContainerTypes', 'NRContainerCapacities', 'NRDateFlags', 'NRNonVolumes' and 'NRVolumeFractions'                                          | 'Run Variables' sheet |
+| row-index              | Index (number) of each relevant row: column headers, start row of each run, end row of all runs                                                                                                        | Run sheets            |
+| run-bounds             | Title, startRowIndex and rowCount, of each run                                                                                                                                                         | Run sheets            |
+| run-group              | Each of the krmConfig.runGroups, stored with its sheet name                                                                                                                                            | krmConfig.json.html   |
+| volumes-and-date-flags | Options for the volumes and date-flags dropdowns, merging values from cells within the Named Ranges 'NRDateFlags', 'NRContainerTypes', 'NRContainerCapacities', 'NRNonVolumes' and 'NRVolumeFractions' | 'Run Variables' sheet |
+
+<!--- @@inject-end: _Cached.md --->
 
 ### Customise > Spreadsheet - Regenerate inputs (checkboxes and dropdowns)
 
