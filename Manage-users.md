@@ -30,6 +30,13 @@ To add permission:
 
 Manage users > Master Spreadsheet - Add Editor
 
+1. Open spreadsheet
+2. Click "Share"
+3. Click the **Add people, groups and calendar events** search field
+4. Type or paste one or more email addresses
+5. Open the **Viewer/Commenter/Editor** dropdown and select **Editor**
+6. Click the **Done** button
+
 ### Mobile App - DEV version
 
 #### 1. Permission to load the app
@@ -55,6 +62,13 @@ If permission is not granted, when the user loads the DEV app they will see this
 To add permission:
 
 Manage users > Test Spreadsheet - Add Editor
+
+1. Open spreadsheet
+2. Click "Share"
+3. Click the **Add people, groups and calendar events** search field
+4. Type or paste one or more email addresses
+5. Open the **Viewer/Commenter/Editor** dropdown and select **Editor**
+6. Click the **Done** button
 
 #### 3. Permission to access test deployments of the app code
 
@@ -192,7 +206,7 @@ Note: removing a Test User does not appear to revoke their ability to load the a
 
 ### Manage users > Cloud Project IAM - Add Project Principal
 
-This opens the "kaicycle-run-mobile-mk1" **Google Cloud** project, where **Project Principals** (Admins) are managed. Only **Project Principals** are able to add **Test Users** (see below).
+This opens the "kaicycle-run-mobile-mk1" **Google Cloud** project, where **Project Principals** (Admins) are managed. Only **Project Principals** are able to add **Test Users** to the project (see above).
 
 If you wish to become a **Project Principal**, please [ask the developer to add you](mailto:dotherightthingnz@gmail.com?subject=[Github]%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20a%20Project%20Principal)
 

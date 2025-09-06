@@ -102,13 +102,32 @@
         padding-left: .8rem;
       }
 
+      pre,
       code {
         background-color: #f3f3f3;
       }
 
+      code {
+        word-wrap: break-word;
+      }
+
+      .placeholder::after {
+        content: " (" attr(data-src) ")";
+        background-color: #fafafa;
+        font-family: Verdana, Geneva, sans-serif;;
+        font-size: .9em;
+      }
+
+      pre {
+        font-size: .8em;
+        overflow: hidden;
+        padding: .2rem;
+        border: 1px dotted #ccc;
+      }
+
       p code,
       li code {
-        font-size: .95em;
+        font-size: .85em;
       }
 
       table {
