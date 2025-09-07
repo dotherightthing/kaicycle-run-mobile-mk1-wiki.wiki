@@ -111,11 +111,9 @@
         word-wrap: break-word;
       }
 
-      .placeholder::after {
-        content: " (" attr(data-src) ")";
-        background-color: #fafafa;
-        font-family: Verdana, Geneva, sans-serif;;
-        font-size: .9em;
+      .placeholder + .info {
+        border-bottom: 1px dotted;
+        cursor: help;
       }
 
       pre {
@@ -179,7 +177,80 @@
       blockquote > p:last-child {
         margin-bottom: 0;
       }
+
+      .button-copy {
+        position: relative;
+        display: block;
+        background: #f3f3f3;
+        font-size: .7rem;
+        width: 8.5ch;
+        padding: .25rem 1.4rem .3rem .4rem;
+        border: 1px dotted #ccc;
+        margin: 0 0 -.7rem auto;
+        cursor: copy;
+      }
+
+      .button-copy::before,
+      .button-copy::after {
+        content: "";
+        background-color: #f3f3f3;
+        width: .5rem;
+        height: .5rem;
+        border: 1px solid;
+        display: block;
+        position: absolute;
+      }
+
+      .button-copy::before {
+        top: .5rem;
+        right: .5rem;
+      }
+
+      .button-copy::after {
+        top: .25rem;
+        right: .25rem;
+        background-color: #f3f3f3;
+      }
+
+      .button-copy:active {
+        background-color: #e3f4e3;
+      }
+
+      .pre-copy {
+        background-color: #e3f4e3;
+      }
     </style>
+    <script>
+      const copyCode = async (code) => {
+        await navigator.clipboard.writeText(code);
+      };
+
+      window.addEventListener('load', () => {
+        const pre = document.querySelectorAll('pre');
+
+        pre.forEach((p) => {
+          const button = document.createElement('button');
+          let code;
+
+          button.classList.add('button-copy');
+          button.innerText = 'Copy';
+          p.parentNode.insertBefore(button, p);
+
+          button.addEventListener('click', () => {
+            code = p.innerText;
+            copyCode(code);
+          });
+
+          button.addEventListener('mousedown', () => {
+            p.classList.add('pre-copy');
+          });
+
+          button.addEventListener('mouseup', () => {
+            p.classList.remove('pre-copy');
+          });
+        });
+      }, false);
+    </script>
   </head>
   <body>
     <!--CONTENT-->

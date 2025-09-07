@@ -4,7 +4,7 @@ Welcome to the Kaicycle App Wiki.
 
 ## Pages
 
-Please select a page from the sidebar.
+Please select a page from the "Pages" menu.
 
 `Kaicycle App menu items` refers to the extra "Kaicycle App" menu which the app adds to the spreadsheet.
 

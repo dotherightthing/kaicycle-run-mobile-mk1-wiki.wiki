@@ -55,51 +55,6 @@ After clearing the cache, you will need to quit and reopen the app (or refresh t
 
 ***
 
-### Develop > Spreadsheet - Master
-
-Opens Kaicycle's copy of the Spreadsheet.
-
-### Develop > Spreadsheet - Master - Apps Script project
-
-Opens the Apps Script project for the Master Spreadsheet.
-
-The Master Spreadsheet connects to the App's Apps Scripts project by importing `KaicycleRunMobileMk1` as a Google Apps Script Library.
-
-App functions are called by **Triggers** which fire when the spreadsheet is opened or edited.
-
-After publishing a new version of the app, update the version the Master Spreadsheet is using:
-
-1. Open menu item
-1. Open **Editor** (left hand nav bar)
-1. Locate **Libraries**
-1. Double-click `KaicycleRunMobileMk1`
-1. Select the latest numbered version from the **Version** dropdown
-1. Click the **Save** button
-
-`Code.js` calls methods in the main app via the `triggerKrm~` functions in the main app's `Middleware.js`.
-
-***
-
-### Develop > Spreadsheet - Test
-
-Opens a copy of the spreadsheet used for testing.
-
-### Develop > Spreadsheet - Test - Apps Script project
-
-Opens the Apps Script project for the Test Spreadsheet.
-
-The Test Spreadsheet connects to the App's Apps Scripts project by importing `KaicycleRunMobileMk1` as a Google Apps Script Library.
-
-App functions are called by **Triggers** which fire when the spreadsheet is opened or edited.
-
-The Test Spreadsheet always uses the `head` (latest) version of `KaicycleRunMobileMk1`.
-
-`Code.js` calls methods in the main app via the `triggerKrm~` functions in the main app's `Middleware.js`.
-
-Please [email the developer to request access](mailto:dotherightthingnz@gmail.com?subject=%20Kaicycle%20Run%20Mobile%20-%20Request%20to%20add%20developer).
-
-***
-
 ### Develop > Unit Tests - Apps Script project
 
 Opens the Apps Script project for the Unit Tests.

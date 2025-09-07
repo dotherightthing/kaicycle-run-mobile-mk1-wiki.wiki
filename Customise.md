@@ -139,5 +139,5 @@ A side effect of changing the dropdown values is that many cells that have alrea
 1. Load the relevant run
 1. Locate the relevant collection
 1. Select a value from the dropdown or toggle a checkbox
-1. **Kaicycle App > Develop > Spreadsheet - Master**
+1. **Kaicycle App > Manage data > Spreadsheet - Master**
 1. Review the cell used by this collection and date and verify that the selected value is shown there.
