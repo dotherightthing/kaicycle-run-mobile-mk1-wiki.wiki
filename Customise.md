@@ -131,21 +131,23 @@ A Mobile App user sees both fraction and litre values.
 
 A Spreadsheet App user sees only the litre values. These can then be added up to show how much food waste was collected.
 
+##### Invalid dropdowns
+
 A side effect of changing the dropdown values is that many cells that have already been filled with a value may become 'invalid'. This is indicated by a red triangle in the top right corner of the cell. Cell data is invalid when the amounts shown in the spreadsheet no longer align with the values in the dropdown. You could manually rectify this by choosing the new most appropriate value from the dropdown, however this is optional as historical data isn't actually used by the Mobile App.
 
-#### If other cells appear invalid
+##### Other invalid cells
 
 The _Regenerate inputs_ action adds Checkboxes and Dropdowns by way of Data Validation rules.
 
-If a red triangle appears in the top right corner of a cell that contains neither a checkbox nor a dropdown, for example a text cell containing an address, this indicates that this cell has somehow been assigned an inappropriate Data Validation rule. The app only adds and removes Data Validation rules from cells appearing _below_ the various collection date headers (e.g. `Apr 1`), so if Data Validation somehow ends up on a cell in a different column, such as the Address column, then you will need to manually remove the Data Validation:
+If a red triangle appears in the top right corner of a cell that contains neither a checkbox nor a dropdown, for example a text cell containing an address, this indicates that this cell has somehow been assigned an inappropriate Data Validation rule. The app only adds and removes Data Validation rules from cells appearing _below_ the various collection date headers (e.g. `Apr 1`), so if Data Validation somehow ends up on a cell in a different column, such as the Address column, then you will need to manually remove the Data Validation as follows:
 
 1. **Data > Data Validation > Remove all**
 1. **Kaicycle App > Customise > Spreadsheet - Regenerate inputs (checkboxes and dropdowns)**
-1. Once this action has finished, look for any cells containing the text `TRUE` or `FALSE`
+1. Once this action has completed, look for any cells containing the text `TRUE` or `FALSE`
 1. These represent checkboxes that have manually been added by the spreadsheet author - these will need to be manually converted back to checkboxes as follows
 1. Click to select a single cell, then COMMAND/CONTROL + Click to select additional non-adjacent cells, or SHIFT + Click to select additional adjacent cells
-1. \*\*Data > Data Validation > Add rule > Criteria > Checkbox > Done
-1. Repeat all steps for each of the run sheets
+1. **Data > Data Validation > Add rule > Criteria > Checkbox > Done**
+1. Repeat the above steps for each of the run sheets.
 
 #### Test your changes
 
